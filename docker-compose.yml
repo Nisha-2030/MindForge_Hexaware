@@ -1,0 +1,58 @@
+version: '3.8'
+
+services:
+  mongodb:
+    image: mongo:7.0
+    container_name: surveytrust_mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_DATABASE: surveytrust
+    volumes:
+      - mongo_data:/data/db
+    networks:
+      - surveytrust_net
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: surveytrust_backend
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - MONGODB_URI=mongodb://mongodb:27017
+      - DATABASE_NAME=surveytrust
+      - HOST=0.0.0.0
+      - PORT=8000
+    depends_on:
+      - mongodb
+    volumes:
+      - ./sample_data:/app/sample_data
+      - ./uploaded_surveys:/app/uploaded_surveys
+    networks:
+      - surveytrust_net
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: surveytrust_frontend
+    restart: unless-stopped
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+    networks:
+      - surveytrust_net
+
+volumes:
+  mongo_data:
+    driver: local
+
+networks:
+  surveytrust_net:
+    driver: bridge
