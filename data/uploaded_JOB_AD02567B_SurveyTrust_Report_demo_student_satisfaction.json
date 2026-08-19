@@ -1,0 +1,1508 @@
+{
+  "platform": "SurveyTrust AI",
+  "version": "1.0.0",
+  "survey_info": {
+    "survey_id": "demo_student_satisfaction",
+    "name": "Student Satisfaction & Campus Experience Survey",
+    "filename": "sample_survey.csv",
+    "uploaded_at": "2026-08-14 07:50:34 UTC",
+    "total_rows": 1025
+  },
+  "validation_summary": {
+    "survey_id": "demo_student_satisfaction",
+    "total_responses": 1025,
+    "trusted_count": 899,
+    "needs_review_count": 106,
+    "suspicious_count": 10,
+    "invalid_count": 10,
+    "overall_trust_score": 79.1,
+    "data_quality_score": 92.9,
+    "issue_counts": {
+      "Duplicate": 167,
+      "Near Duplicate": 2,
+      "Missing Value": 0,
+      "Invalid Value": 65,
+      "Statistical Outlier": 83,
+      "ML Anomaly": 31,
+      "Fast Completion": 45,
+      "Straight-line": 101
+    },
+    "avg_completion_time": 388.1,
+    "median_completion_time": 332,
+    "analyzed_at": "2026-08-14 07:50:35 UTC",
+    "duration_seconds": 0.64
+  },
+  "executive_ai_report": {},
+  "rules_applied": [
+    {
+      "_id": "6a7ec89fbda3d547f3761f51",
+      "rule_id": "default_rule_age_range",
+      "column": "respondent_age",
+      "condition": "1.0 - 120.0",
+      "name": "Age Valid Range Check",
+      "params": {
+        "min": 1,
+        "max": 120
+      },
+      "rule_type": "Range",
+      "severity": "Error",
+      "status": true
+    },
+    {
+      "_id": "6a7ec89fbda3d547f3761f52",
+      "rule_id": "default_rule_rating_q1_satisfaction",
+      "column": "q1_satisfaction",
+      "condition": "1 - 5",
+      "name": "Rating Scale Check (q1_satisfaction)",
+      "params": {
+        "min": 1,
+        "max": 5
+      },
+      "rule_type": "Range",
+      "severity": "Error",
+      "status": true
+    },
+    {
+      "_id": "6a7ec89fbda3d547f3761f53",
+      "rule_id": "default_rule_rating_q2_ease_of_use",
+      "column": "q2_ease_of_use",
+      "condition": "1 - 5",
+      "name": "Rating Scale Check (q2_ease_of_use)",
+      "params": {
+        "min": 1,
+        "max": 5
+      },
+      "rule_type": "Range",
+      "severity": "Error",
+      "status": true
+    },
+    {
+      "_id": "6a7ec89fbda3d547f3761f54",
+      "rule_id": "default_rule_rating_q3_support_quality",
+      "column": "q3_support_quality",
+      "condition": "1 - 5",
+      "name": "Rating Scale Check (q3_support_quality)",
+      "params": {
+        "min": 1,
+        "max": 5
+      },
+      "rule_type": "Range",
+      "severity": "Error",
+      "status": true
+    },
+    {
+      "_id": "6a7ec89fbda3d547f3761f55",
+      "rule_id": "default_rule_rating_q4_feature_variety",
+      "column": "q4_feature_variety",
+      "condition": "1 - 5",
+      "name": "Rating Scale Check (q4_feature_variety)",
+      "params": {
+        "min": 1,
+        "max": 5
+      },
+      "rule_type": "Range",
+      "severity": "Error",
+      "status": true
+    },
+    {
+      "_id": "6a7ec89fbda3d547f3761f56",
+      "rule_id": "default_rule_rating_q5_value_for_money",
+      "column": "q5_value_for_money",
+      "condition": "1 - 5",
+      "name": "Rating Scale Check (q5_value_for_money)",
+      "params": {
+        "min": 1,
+        "max": 5
+      },
+      "rule_type": "Range",
+      "severity": "Error",
+      "status": true
+    },
+    {
+      "_id": "6a7ec89fbda3d547f3761f57",
+      "rule_id": "default_rule_rating_q6_recommend_nps",
+      "column": "q6_recommend_nps",
+      "condition": "0 - 10",
+      "name": "Rating Scale Check (q6_recommend_nps)",
+      "params": {
+        "min": 0,
+        "max": 10
+      },
+      "rule_type": "Range",
+      "severity": "Error",
+      "status": true
+    },
+    {
+      "_id": "6a7ec89fbda3d547f3761f58",
+      "rule_id": "default_rule_rating_q7_interface_design",
+      "column": "q7_interface_design",
+      "condition": "1 - 5",
+      "name": "Rating Scale Check (q7_interface_design)",
+      "params": {
+        "min": 1,
+        "max": 5
+      },
+      "rule_type": "Range",
+      "severity": "Error",
+      "status": true
+    },
+    {
+      "_id": "6a7ec89fbda3d547f3761f59",
+      "rule_id": "default_rule_rating_q8_reliability",
+      "column": "q8_reliability",
+      "condition": "1 - 5",
+      "name": "Rating Scale Check (q8_reliability)",
+      "params": {
+        "min": 1,
+        "max": 5
+      },
+      "rule_type": "Range",
+      "severity": "Error",
+      "status": true
+    },
+    {
+      "_id": "6a7ec89fbda3d547f3761f5a",
+      "rule_id": "default_rule_rating_q9_learning_curve",
+      "column": "q9_learning_curve",
+      "condition": "1 - 5",
+      "name": "Rating Scale Check (q9_learning_curve)",
+      "params": {
+        "min": 1,
+        "max": 5
+      },
+      "rule_type": "Range",
+      "severity": "Error",
+      "status": true
+    },
+    {
+      "_id": "6a7ec89fbda3d547f3761f5b",
+      "rule_id": "default_rule_rating_q10_overall_experience",
+      "column": "q10_overall_experience",
+      "condition": "0 - 10",
+      "name": "Rating Scale Check (q10_overall_experience)",
+      "params": {
+        "min": 0,
+        "max": 10
+      },
+      "rule_type": "Range",
+      "severity": "Error",
+      "status": true
+    },
+    {
+      "_id": "6a7ec89fbda3d547f3761f5c",
+      "rule_id": "default_rule_min_completion_time",
+      "column": "completion_time_seconds",
+      "condition": "Min 30.0s",
+      "name": "Minimum Completion Time Check",
+      "params": {
+        "min": 30,
+        "max": 86400
+      },
+      "rule_type": "Range",
+      "severity": "Warning",
+      "status": true
+    },
+    {
+      "_id": "6a7ec89fbda3d547f3761f5d",
+      "rule_id": "default_rule_req_id",
+      "column": "response_id",
+      "condition": "Cannot be empty",
+      "name": "Required Response ID",
+      "params": {},
+      "rule_type": "Required",
+      "severity": "Error",
+      "status": true
+    }
+  ],
+  "flagged_responses_sample": [
+    {
+      "response_id": "R0095",
+      "trust_score": 67.8,
+      "risk_score": 32.2,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 12.7,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0877",
+        "straight_line_ratio": 80,
+        "pattern_score": 60,
+        "completion_time_score": 0,
+        "completion_time_seconds": 352,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0877)",
+          "Straight-Line Response (80% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0283",
+      "trust_score": 69.1,
+      "risk_score": 30.9,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 7.8,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0861",
+        "straight_line_ratio": 80,
+        "pattern_score": 60,
+        "completion_time_score": 0,
+        "completion_time_seconds": 352,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0861)",
+          "Straight-Line Response (80% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0354",
+      "trust_score": 68.3,
+      "risk_score": 31.7,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Straight-line",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 24.9,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 67.2,
+        "matched_response_id": "R0032",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 362,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0861",
+      "trust_score": 69.1,
+      "risk_score": 30.9,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 7.8,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0283",
+        "straight_line_ratio": 80,
+        "pattern_score": 60,
+        "completion_time_score": 0,
+        "completion_time_seconds": 352,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0283)",
+          "Straight-Line Response (80% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0862",
+      "trust_score": 69.1,
+      "risk_score": 30.9,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 7.8,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0283",
+        "straight_line_ratio": 80,
+        "pattern_score": 60,
+        "completion_time_score": 0,
+        "completion_time_seconds": 352,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0283)",
+          "Straight-Line Response (80% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0877",
+      "trust_score": 67.8,
+      "risk_score": 32.2,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 12.7,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0095",
+        "straight_line_ratio": 80,
+        "pattern_score": 60,
+        "completion_time_score": 0,
+        "completion_time_seconds": 352,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0095)",
+          "Straight-Line Response (80% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0878",
+      "trust_score": 67.8,
+      "risk_score": 32.2,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 12.7,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0095",
+        "straight_line_ratio": 80,
+        "pattern_score": 60,
+        "completion_time_score": 0,
+        "completion_time_seconds": 352,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0095)",
+          "Straight-Line Response (80% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0891",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0.1,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0893",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 290,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0893)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0892",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0894",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 295,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0894)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0893",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0.1,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0891",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 290,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0891)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0894",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0892",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 295,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0892)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0895",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0.1,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0891",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 290,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0891)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0896",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0892",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 295,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0892)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0897",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0.1,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0891",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 290,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0891)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0898",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0892",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 295,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0892)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0899",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0.1,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0891",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 290,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0891)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0900",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0892",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 295,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0892)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0901",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0.1,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0891",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 290,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0891)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0902",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0892",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 295,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0892)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0903",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0.1,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0891",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 290,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0891)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0904",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0892",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 295,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0892)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0905",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0.1,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0891",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 290,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0891)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0906",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0892",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 295,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0892)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0907",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0.1,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0891",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 290,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0891)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0908",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0892",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 295,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0892)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0909",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0.1,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0891",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 290,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0891)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0910",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0892",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 295,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0892)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0911",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0.1,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0891",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 290,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0891)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0912",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0892",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 295,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0892)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0913",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0.1,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0891",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 290,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0891)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0914",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0892",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 295,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0892)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0915",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0.1,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0891",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 290,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0891)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0916",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0892",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 295,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0892)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0917",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0.1,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0891",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 290,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0891)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0918",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0892",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 295,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0892)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0919",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0.1,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0891",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 290,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0891)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0920",
+      "trust_score": 68,
+      "risk_score": 32,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 0,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0892",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 295,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0892)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0921",
+      "trust_score": 48.7,
+      "risk_score": 51.3,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 25.3,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0924",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 65,
+        "completion_time_seconds": 45,
+        "statistical_outlier_fields": [
+          "completion_time_seconds (Z=0.6)"
+        ],
+        "detected_issues": [
+          "Exact Duplicate (matches R0924)",
+          "Statistical Outlier in 1 fields",
+          "Straight-Line Response (90% identical)",
+          "Abnormally Fast Completion Time"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0922",
+      "trust_score": 25.2,
+      "risk_score": 74.8,
+      "status": "SUSPICIOUS",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 68.2,
+        "anomaly_reason": "High dimensional divergence in feature 'q6_recommend_nps' (Isolation Forest score 68.2)",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0925",
+        "straight_line_ratio": 100,
+        "pattern_score": 100,
+        "completion_time_score": 65,
+        "completion_time_seconds": 38,
+        "statistical_outlier_fields": [
+          "completion_time_seconds (Z=0.6)"
+        ],
+        "detected_issues": [
+          "Exact Duplicate (matches R0925)",
+          "Isolation Forest Multi-Feature Anomaly",
+          "Statistical Outlier in 1 fields",
+          "Straight-Line Response (100% identical)",
+          "Abnormally Fast Completion Time"
+        ]
+      },
+      "explanation": "Response R0922 is highly suspicious primarily because high similarity (100%) matching response r0925. Additional signals include isolation forest multidimensional anomaly score of 68%."
+    },
+    {
+      "response_id": "R0923",
+      "trust_score": 63.6,
+      "risk_score": 36.4,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 17.7,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0926",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 210,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0926)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0924",
+      "trust_score": 48.7,
+      "risk_score": 51.3,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 25.3,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0921",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 65,
+        "completion_time_seconds": 45,
+        "statistical_outlier_fields": [
+          "completion_time_seconds (Z=0.6)"
+        ],
+        "detected_issues": [
+          "Exact Duplicate (matches R0921)",
+          "Statistical Outlier in 1 fields",
+          "Straight-Line Response (90% identical)",
+          "Abnormally Fast Completion Time"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0925",
+      "trust_score": 25.2,
+      "risk_score": 74.8,
+      "status": "SUSPICIOUS",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 68.2,
+        "anomaly_reason": "High dimensional divergence in feature 'q6_recommend_nps' (Isolation Forest score 68.2)",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0922",
+        "straight_line_ratio": 100,
+        "pattern_score": 100,
+        "completion_time_score": 65,
+        "completion_time_seconds": 38,
+        "statistical_outlier_fields": [
+          "completion_time_seconds (Z=0.6)"
+        ],
+        "detected_issues": [
+          "Exact Duplicate (matches R0922)",
+          "Isolation Forest Multi-Feature Anomaly",
+          "Statistical Outlier in 1 fields",
+          "Straight-Line Response (100% identical)",
+          "Abnormally Fast Completion Time"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0926",
+      "trust_score": 63.6,
+      "risk_score": 36.4,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 17.7,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0923",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 210,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0923)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0927",
+      "trust_score": 48.7,
+      "risk_score": 51.3,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 25.3,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0921",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 65,
+        "completion_time_seconds": 45,
+        "statistical_outlier_fields": [
+          "completion_time_seconds (Z=0.6)"
+        ],
+        "detected_issues": [
+          "Exact Duplicate (matches R0921)",
+          "Statistical Outlier in 1 fields",
+          "Straight-Line Response (90% identical)",
+          "Abnormally Fast Completion Time"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0928",
+      "trust_score": 25.2,
+      "risk_score": 74.8,
+      "status": "SUSPICIOUS",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 68.2,
+        "anomaly_reason": "High dimensional divergence in feature 'q6_recommend_nps' (Isolation Forest score 68.2)",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0922",
+        "straight_line_ratio": 100,
+        "pattern_score": 100,
+        "completion_time_score": 65,
+        "completion_time_seconds": 38,
+        "statistical_outlier_fields": [
+          "completion_time_seconds (Z=0.6)"
+        ],
+        "detected_issues": [
+          "Exact Duplicate (matches R0922)",
+          "Isolation Forest Multi-Feature Anomaly",
+          "Statistical Outlier in 1 fields",
+          "Straight-Line Response (100% identical)",
+          "Abnormally Fast Completion Time"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0929",
+      "trust_score": 63.6,
+      "risk_score": 36.4,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 17.7,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0923",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 210,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0923)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0930",
+      "trust_score": 48.7,
+      "risk_score": 51.3,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 25.3,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0921",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 65,
+        "completion_time_seconds": 45,
+        "statistical_outlier_fields": [
+          "completion_time_seconds (Z=0.6)"
+        ],
+        "detected_issues": [
+          "Exact Duplicate (matches R0921)",
+          "Statistical Outlier in 1 fields",
+          "Straight-Line Response (90% identical)",
+          "Abnormally Fast Completion Time"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0931",
+      "trust_score": 25.2,
+      "risk_score": 74.8,
+      "status": "SUSPICIOUS",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 68.2,
+        "anomaly_reason": "High dimensional divergence in feature 'q6_recommend_nps' (Isolation Forest score 68.2)",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0922",
+        "straight_line_ratio": 100,
+        "pattern_score": 100,
+        "completion_time_score": 65,
+        "completion_time_seconds": 38,
+        "statistical_outlier_fields": [
+          "completion_time_seconds (Z=0.6)"
+        ],
+        "detected_issues": [
+          "Exact Duplicate (matches R0922)",
+          "Isolation Forest Multi-Feature Anomaly",
+          "Statistical Outlier in 1 fields",
+          "Straight-Line Response (100% identical)",
+          "Abnormally Fast Completion Time"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0932",
+      "trust_score": 63.6,
+      "risk_score": 36.4,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 17.7,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0923",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 0,
+        "completion_time_seconds": 210,
+        "statistical_outlier_fields": [],
+        "detected_issues": [
+          "Exact Duplicate (matches R0923)",
+          "Straight-Line Response (90% identical)"
+        ]
+      },
+      "explanation": null
+    },
+    {
+      "response_id": "R0933",
+      "trust_score": 48.7,
+      "risk_score": 51.3,
+      "status": "NEEDS REVIEW",
+      "main_issue": "Duplicate",
+      "evidence": {
+        "rule_violations": [],
+        "rule_score": 0,
+        "anomaly_score": 25.3,
+        "anomaly_reason": "Conforms to multivariate distribution baseline",
+        "duplicate_similarity_score": 100,
+        "matched_response_id": "R0921",
+        "straight_line_ratio": 90,
+        "pattern_score": 80,
+        "completion_time_score": 65,
+        "completion_time_seconds": 45,
+        "statistical_outlier_fields": [
+          "completion_time_seconds (Z=0.6)"
+        ],
+        "detected_issues": [
+          "Exact Duplicate (matches R0921)",
+          "Statistical Outlier in 1 fields",
+          "Straight-Line Response (90% identical)",
+          "Abnormally Fast Completion Time"
+        ]
+      },
+      "explanation": null
+    }
+  ]
+}

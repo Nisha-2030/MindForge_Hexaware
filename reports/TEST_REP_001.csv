@@ -1,0 +1,2 @@
+record_id,state,enumerator_id,risk_score,severity,primary_reason
+REC_01,Maharashtra,E101,88,CRITICAL,Rule violation
