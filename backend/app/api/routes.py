@@ -342,6 +342,7 @@ def get_dashboard_metrics(db: Session = Depends(get_db)):
         state_anomalies=state_anomalies,
         monthly_trend=monthly_trend,
         top_risky_enumerators=top_enum_list,
+        top_risky_clusters=top_clu_list
     )
 
 @router.get("/anomalies", response_model=List[AnomalyFlagResponse])
