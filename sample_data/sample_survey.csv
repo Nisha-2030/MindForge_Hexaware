@@ -1,0 +1,1026 @@
+response_id,respondent_age,gender,education,employment_status,annual_income,experience_years,q1_satisfaction,q2_ease_of_use,q3_support_quality,q4_feature_variety,q5_value_for_money,q6_recommend_nps,q7_interface_design,q8_reliability,q9_learning_curve,q10_overall_experience,completion_time_seconds,feedback_text
+R0001,39.0,Female,Bachelor's,Part-time,71543.0,10.0,3,3.0,5,3.0,5,7,5,4.0,3,3,378,
+R0002,50.0,Male,Bachelor's,Part-time,69146.0,8.0,3,3.0,3,2.0,1,4,3,2.0,1,1,325,"Good tool, though has room for occasional UX improvements."
+R0003,51.0,Non-Binary,Master's,Full-time,94185.0,26.0,3,3.0,4,3.0,4,8,5,4.0,3,5,311,Really liked the quick responsiveness and customer support.
+R0004,39.0,Prefer not to say,Bachelor's,Part-time,63414.0,11.0,4,4.0,3,4.0,2,5,2,4.0,2,3,312,"Solid interface, helps our organization save considerable time."
+R0005,36.0,Female,Associate Degree,Self-employed,27167.0,16.0,2,1.0,2,2.0,1,4,3,3.0,3,1,236,"Great features overall, highly recommend for team workflows."
+R0006,27.0,Male,Master's,Self-employed,49679.0,7.0,5,5.0,5,3.0,5,8,3,3.0,3,4,358,Really liked the quick responsiveness and customer support.
+R0007,24.0,Male,Doctorate,Full-time,39692.0,4.0,5,5.0,5,4.0,5,9,4,5.0,5,5,427,
+R0008,31.0,Prefer not to say,Associate Degree,Self-employed,76688.0,9.0,5,4.0,3,3.0,3,7,5,3.0,5,4,254,"Average experience, meets basic expectations for survey needs."
+R0009,28.0,Prefer not to say,Associate Degree,Part-time,77773.0,8.0,4,5.0,5,4.0,5,10,5,5.0,4,5,270,"Fair product overall, would love to see more automation options."
+R0010,38.0,Female,Doctorate,Part-time,59984.0,18.0,5,3.0,5,4.0,5,7,3,4.0,3,5,322,"Decent functionality, learning curve is moderate."
+R0011,27.0,Female,Doctorate,Self-employed,121306.0,2.0,3,3.0,2,2.0,2,5,2,4.0,3,2,339,"Decent functionality, learning curve is moderate."
+R0012,22.0,Male,High School,Unemployed,5859.0,3.0,4,5.0,5,5.0,5,9,5,5.0,5,4,326,"Average experience, meets basic expectations for survey needs."
+R0013,38.0,Non-Binary,Associate Degree,Part-time,43372.0,16.0,2,2.0,2,3.0,2,5,4,2.0,2,2,405,The platform experience is very smooth and intuitive.
+R0014,64.0,Male,Bachelor's,Full-time,104840.0,29.0,3,5.0,3,4.0,5,8,3,5.0,3,5,353,Frequent minor glitches and difficult navigation on mobile.
+R0015,43.0,Prefer not to say,Master's,Self-employed,49772.0,23.0,4,4.0,4,5.0,5,10,5,5.0,5,5,245,
+R0016,42.0,Female,Bachelor's,Self-employed,61546.0,22.0,3,3.0,3,3.0,5,8,3,4.0,3,4,259,Really liked the quick responsiveness and customer support.
+R0017,24.0,Prefer not to say,Bachelor's,Full-time,46736.0,4.0,4,4.0,4,4.0,5,10,5,4.0,5,4,348,
+R0018,40.0,Female,Associate Degree,Self-employed,97193.0,20.0,3,3.0,3,4.0,4,6,2,2.0,3,2,393,Frequent minor glitches and difficult navigation on mobile.
+R0019,42.0,Female,Doctorate,Full-time,69820.0,3.0,5,5.0,5,4.0,4,9,4,4.0,5,4,302,"Solid interface, helps our organization save considerable time."
+R0020,18.0,Prefer not to say,High School,Unemployed,6588.0,1.0,5,4.0,5,4.0,5,10,5,4.0,5,5,405,Very satisfied with the ease of use and clean user interface.
+R0021,21.0,Prefer not to say,High School,Unemployed,23240.0,2.0,5,4.0,4,5.0,5,9,4,5.0,4,5,268,
+R0022,43.0,Non-Binary,Bachelor's,Full-time,82414.0,13.0,3,4.0,5,5.0,4,7,5,5.0,4,5,277,
+R0023,33.0,Male,Doctorate,Full-time,99324.0,13.0,4,4.0,2,3.0,3,5,4,3.0,2,4,387,Very satisfied with the ease of use and clean user interface.
+R0024,50.0,Prefer not to say,Doctorate,Full-time,83454.0,4.0,2,2.0,1,1.0,2,3,3,2.0,1,3,542,Pricing is somewhat high for the current feature set provided.
+R0025,23.0,Prefer not to say,Bachelor's,Full-time,65034.0,3.0,1,3.0,1,2.0,3,3,2,1.0,1,2,336,The platform experience is very smooth and intuitive.
+R0026,18.0,Non-Binary,High School,Unemployed,17714.0,1.0,1,2.0,3,2.0,3,3,1,1.0,1,2,402,
+R0027,31.0,Non-Binary,Associate Degree,Part-time,83927.0,11.0,1,2.0,1,3.0,1,4,1,2.0,1,1,428,"Fair product overall, would love to see more automation options."
+R0028,28.0,Non-Binary,Doctorate,Full-time,54787.0,8.0,4,2.0,3,3.0,3,5,3,3.0,4,4,309,"Decent functionality, learning curve is moderate."
+R0029,44.0,Non-Binary,Bachelor's,Full-time,83218.0,24.0,3,5.0,4,3.0,3,8,4,5.0,4,4,308,"Decent functionality, learning curve is moderate."
+R0030,39.0,Female,Associate Degree,Part-time,77426.0,8.0,3,5.0,4,3.0,5,7,4,4.0,3,5,398,Frequent minor glitches and difficult navigation on mobile.
+R0031,26.0,Non-Binary,Bachelor's,Part-time,66808.0,6.0,5,4.0,5,4.0,4,8,5,4.0,5,3,316,
+R0032,18.0,Prefer not to say,Student,Unemployed,25450.0,1.0,5,5.0,5,5.0,4,10,5,4.0,5,5,180,"Good tool, though has room for occasional UX improvements."
+R0033,37.0,Prefer not to say,Associate Degree,Self-employed,65112.0,17.0,5,4.0,5,3.0,5,7,4,5.0,5,5,322,Really liked the quick responsiveness and customer support.
+R0034,38.0,Male,Doctorate,Full-time,70848.0,18.0,3,3.0,3,3.0,4,7,4,4.0,5,5,352,
+R0035,18.0,Prefer not to say,Bachelor's,Part-time,22575.0,1.0,5,5.0,3,3.0,4,7,3,5.0,5,4,355,
+R0036,33.0,Male,Bachelor's,Self-employed,27030.0,6.0,3,4.0,4,4.0,4,6,3,4.0,4,4,338,"Decent functionality, learning curve is moderate."
+R0037,34.0,Prefer not to say,Master's,Part-time,136581.0,14.0,5,5.0,4,5.0,5,10,5,4.0,5,5,328,
+R0038,37.0,Non-Binary,Master's,Self-employed,74132.0,12.0,5,3.0,3,3.0,3,8,5,3.0,5,3,269,
+R0039,46.0,Prefer not to say,Doctorate,Part-time,93798.0,16.0,4,4.0,5,5.0,5,9,5,5.0,5,4,387,Very satisfied with the ease of use and clean user interface.
+R0040,23.0,Prefer not to say,Associate Degree,Part-time,110069.0,3.0,3,3.0,1,2.0,1,4,2,2.0,1,2,255,Support response time could definitely be faster.
+R0041,40.0,Prefer not to say,Master's,Self-employed,129761.0,6.0,5,4.0,5,5.0,5,9,4,5.0,5,4,280,"Great features overall, highly recommend for team workflows."
+R0042,27.0,Female,Doctorate,Self-employed,77491.0,7.0,4,4.0,4,4.0,4,8,4,3.0,4,3,309,The platform experience is very smooth and intuitive.
+R0043,18.0,Non-Binary,High School,Unemployed,21129.0,0.0,4,2.0,2,2.0,2,5,4,2.0,2,2,344,Really liked the quick responsiveness and customer support.
+R0044,39.0,Male,Associate Degree,Part-time,52132.0,10.0,3,2.0,4,4.0,4,5,2,3.0,2,4,377,
+R0045,32.0,Non-Binary,Associate Degree,Self-employed,65293.0,12.0,3,5.0,5,5.0,3,7,5,4.0,5,5,286,Frequent minor glitches and difficult navigation on mobile.
+R0046,30.0,Female,Doctorate,Part-time,88903.0,10.0,2,1.0,3,3.0,2,3,2,2.0,1,2,402,Support response time could definitely be faster.
+R0047,39.0,Prefer not to say,Master's,Self-employed,109097.0,7.0,3,3.0,2,3.0,3,4,2,2.0,3,3,492,
+R0048,30.0,Male,Bachelor's,Self-employed,69853.0,10.0,4,5.0,5,5.0,5,10,5,4.0,5,5,253,
+R0049,47.0,Male,Doctorate,Self-employed,107484.0,12.0,5,5.0,4,5.0,3,7,3,3.0,5,4,287,"Solid interface, helps our organization save considerable time."
+R0050,40.0,Prefer not to say,Associate Degree,Self-employed,105426.0,20.0,2,3.0,2,3.0,4,5,3,4.0,4,3,353,"Decent functionality, learning curve is moderate."
+R0051,43.0,Non-Binary,Associate Degree,Part-time,79370.0,19.0,4,5.0,4,4.0,4,8,3,3.0,5,3,266,Pricing is somewhat high for the current feature set provided.
+R0052,45.0,Male,Master's,Full-time,108127.0,25.0,5,5.0,5,5.0,5,10,4,4.0,5,4,384,Very satisfied with the ease of use and clean user interface.
+R0053,23.0,Female,Master's,Self-employed,56220.0,3.0,4,3.0,4,2.0,4,6,2,2.0,4,3,272,"Fair product overall, would love to see more automation options."
+R0054,42.0,Non-Binary,Master's,Full-time,106709.0,10.0,3,2.0,2,3.0,3,5,4,4.0,4,2,365,
+R0055,44.0,Non-Binary,Bachelor's,Full-time,53308.0,5.0,5,5.0,5,5.0,4,10,5,5.0,5,5,348,Very satisfied with the ease of use and clean user interface.
+R0056,18.0,Female,Student,Unemployed,11099.0,0.0,2,4.0,2,3.0,4,5,2,2.0,2,4,293,
+R0057,33.0,Female,Associate Degree,Self-employed,83528.0,13.0,5,5.0,4,4.0,5,10,5,5.0,4,5,356,
+R0058,43.0,Non-Binary,Master's,Self-employed,75325.0,5.0,4,5.0,4,5.0,4,9,4,4.0,5,5,427,Frequent minor glitches and difficult navigation on mobile.
+R0059,31.0,Non-Binary,Associate Degree,Full-time,143004.0,11.0,2,3.0,2,2.0,3,4,2,1.0,3,1,377,Pricing is somewhat high for the current feature set provided.
+R0060,24.0,Non-Binary,Doctorate,Full-time,48227.0,4.0,5,5.0,5,3.0,5,8,5,3.0,3,4,368,"Fair product overall, would love to see more automation options."
+R0061,31.0,Non-Binary,Master's,Part-time,92850.0,11.0,2,1.0,2,2.0,2,4,2,3.0,1,1,368,Pricing is somewhat high for the current feature set provided.
+R0062,33.0,Prefer not to say,Doctorate,Part-time,53830.0,13.0,4,2.0,3,2.0,3,6,3,2.0,3,4,249,The platform experience is very smooth and intuitive.
+R0063,29.0,Prefer not to say,Associate Degree,Full-time,96409.0,8.0,5,5.0,5,5.0,5,9,4,5.0,5,4,352,"Fair product overall, would love to see more automation options."
+R0064,20.0,Prefer not to say,High School,Student,28403.0,1.0,1,2.0,3,1.0,3,4,1,1.0,1,2,377,Support response time could definitely be faster.
+R0065,53.0,Male,Associate Degree,Part-time,80773.0,11.0,5,5.0,5,5.0,5,9,5,5.0,4,5,291,
+R0066,45.0,Male,Bachelor's,Self-employed,76284.0,25.0,3,3.0,4,3.0,2,6,4,3.0,4,4,392,"Fair product overall, would love to see more automation options."
+R0067,45.0,Male,Associate Degree,Part-time,51024.0,17.0,4,5.0,5,4.0,4,8,3,5.0,3,5,422,"Average experience, meets basic expectations for survey needs."
+R0068,43.0,Female,Doctorate,Part-time,59902.0,17.0,2,2.0,3,3.0,1,4,1,1.0,3,3,358,Really liked the quick responsiveness and customer support.
+R0069,36.0,Prefer not to say,Bachelor's,Part-time,75598.0,16.0,4,2.0,3,4.0,2,5,3,3.0,3,4,392,Support response time could definitely be faster.
+R0070,49.0,Female,Doctorate,Part-time,75182.0,29.0,5,5.0,5,5.0,5,9,5,4.0,4,5,419,Very satisfied with the ease of use and clean user interface.
+R0071,44.0,Male,Bachelor's,Self-employed,80807.0,5.0,4,4.0,2,3.0,2,6,2,2.0,3,2,350,
+R0072,21.0,Non-Binary,Bachelor's,Student,7349.0,1.0,5,5.0,5,4.0,4,9,4,5.0,5,5,249,"Fair product overall, would love to see more automation options."
+R0073,28.0,Male,Master's,Self-employed,77046.0,8.0,4,4.0,5,3.0,4,8,5,5.0,3,3,478,"Good tool, though has room for occasional UX improvements."
+R0074,18.0,Non-Binary,Student,Part-time,12163.0,2.0,5,4.0,5,5.0,4,9,5,5.0,5,5,315,
+R0075,34.0,Non-Binary,Bachelor's,Part-time,52671.0,14.0,3,5.0,5,5.0,3,8,4,3.0,5,4,319,
+R0076,51.0,Male,Doctorate,Part-time,78213.0,26.0,3,3.0,1,3.0,1,3,2,2.0,1,3,372,"Great features overall, highly recommend for team workflows."
+R0077,20.0,Female,Bachelor's,Part-time,7133.0,3.0,3,3.0,5,4.0,5,8,3,4.0,4,4,342,"Good tool, though has room for occasional UX improvements."
+R0078,26.0,Female,Associate Degree,Full-time,128598.0,6.0,2,4.0,4,4.0,3,6,2,3.0,2,3,378,"Fair product overall, would love to see more automation options."
+R0079,18.0,Non-Binary,Student,Unemployed,24879.0,2.0,5,5.0,5,4.0,5,9,5,4.0,5,5,351,Frequent minor glitches and difficult navigation on mobile.
+R0080,29.0,Male,Bachelor's,Part-time,33271.0,9.0,5,5.0,5,5.0,4,9,4,4.0,5,5,293,
+R0081,52.0,Male,Master's,Self-employed,66643.0,16.0,5,5.0,5,5.0,4,7,4,5.0,3,4,320,Very satisfied with the ease of use and clean user interface.
+R0082,37.0,Female,Doctorate,Full-time,34694.0,16.0,4,5.0,4,5.0,5,10,4,5.0,5,4,396,"Fair product overall, would love to see more automation options."
+R0083,47.0,Female,Master's,Part-time,84432.0,22.0,4,4.0,5,4.0,4,9,4,5.0,4,5,439,
+R0084,19.0,Male,Bachelor's,Student,11193.0,0.0,3,3.0,5,4.0,3,7,5,3.0,3,3,450,"Solid interface, helps our organization save considerable time."
+R0085,47.0,Non-Binary,Bachelor's,Full-time,57308.0,10.0,2,4.0,3,4.0,2,5,3,3.0,3,4,366,"Fair product overall, would love to see more automation options."
+R0086,42.0,Male,Bachelor's,Part-time,51826.0,22.0,4,4.0,3,3.0,4,5,2,3.0,3,3,336,"Fair product overall, would love to see more automation options."
+R0087,18.0,Prefer not to say,High School,Student,9330.0,2.0,4,4.0,4,5.0,5,10,5,5.0,5,5,278,Frequent minor glitches and difficult navigation on mobile.
+R0088,18.0,Prefer not to say,High School,Unemployed,20396.0,0.0,4,4.0,4,4.0,2,6,3,2.0,3,3,261,"Average experience, meets basic expectations for survey needs."
+R0089,29.0,Prefer not to say,Bachelor's,Self-employed,78268.0,9.0,5,4.0,4,3.0,5,8,3,3.0,3,3,426,Pricing is somewhat high for the current feature set provided.
+R0090,18.0,Non-Binary,High School,Unemployed,17578.0,0.0,5,5.0,5,5.0,4,10,5,5.0,5,5,364,
+R0091,44.0,Non-Binary,Doctorate,Self-employed,69938.0,5.0,5,4.0,4,5.0,5,9,4,5.0,5,5,343,
+R0092,41.0,Non-Binary,Master's,Self-employed,78152.0,21.0,5,5.0,5,5.0,5,9,5,5.0,5,5,226,
+R0093,48.0,Non-Binary,Doctorate,Self-employed,59621.0,13.0,2,2.0,4,4.0,3,5,2,4.0,4,2,466,
+R0094,41.0,Male,Associate Degree,Self-employed,76774.0,16.0,3,4.0,4,5.0,4,7,3,3.0,3,5,366,
+R0095,32.0,Female,Doctorate,Self-employed,62839.0,12.0,5,5.0,5,5.0,5,9,5,4.0,5,5,352,
+R0096,43.0,Prefer not to say,Doctorate,Full-time,63386.0,9.0,5,4.0,4,4.0,5,9,4,5.0,5,5,302,
+R0097,30.0,Prefer not to say,Associate Degree,Full-time,98800.0,6.0,5,5.0,4,5.0,5,10,4,5.0,5,4,427,"Fair product overall, would love to see more automation options."
+R0098,37.0,Female,Doctorate,Part-time,89532.0,15.0,5,5.0,5,5.0,5,9,5,4.0,5,4,302,Frequent minor glitches and difficult navigation on mobile.
+R0099,43.0,Prefer not to say,Doctorate,Full-time,88793.0,15.0,2,2.0,3,4.0,3,5,3,3.0,4,3,297,
+R0100,18.0,Male,High School,Unemployed,24410.0,0.0,5,4.0,5,5.0,5,9,4,4.0,4,5,266,
+R0101,40.0,Male,Bachelor's,Full-time,69945.0,20.0,2,2.0,3,3.0,2,4,3,2.0,1,2,326,
+R0102,46.0,Prefer not to say,Doctorate,Self-employed,95635.0,20.0,3,4.0,2,3.0,3,6,2,2.0,3,3,388,
+R0103,48.0,Female,Associate Degree,Self-employed,75525.0,20.0,5,4.0,5,5.0,5,9,5,5.0,5,5,380,
+R0104,30.0,Female,Associate Degree,Full-time,83104.0,10.0,3,4.0,2,4.0,4,5,2,2.0,4,3,332,"Decent functionality, learning curve is moderate."
+R0105,35.0,Male,Doctorate,Self-employed,89878.0,11.0,5,5.0,5,5.0,4,10,4,5.0,4,5,290,Very satisfied with the ease of use and clean user interface.
+R0106,57.0,Non-Binary,Master's,Self-employed,49849.0,4.0,5,4.0,5,5.0,5,10,4,5.0,5,4,267,"Average experience, meets basic expectations for survey needs."
+R0107,46.0,Non-Binary,Master's,Part-time,94791.0,24.0,4,4.0,4,2.0,4,6,4,3.0,2,3,377,"Solid interface, helps our organization save considerable time."
+R0108,40.0,Non-Binary,Associate Degree,Full-time,74693.0,9.0,3,3.0,4,3.0,5,7,5,4.0,5,3,286,"Great features overall, highly recommend for team workflows."
+R0109,34.0,Male,Master's,Part-time,58070.0,14.0,4,5.0,5,4.0,5,10,5,5.0,4,5,398,Pricing is somewhat high for the current feature set provided.
+R0110,32.0,Prefer not to say,Master's,Part-time,54362.0,9.0,4,3.0,4,5.0,5,8,4,4.0,4,5,320,"Great features overall, highly recommend for team workflows."
+R0111,38.0,Male,Master's,Self-employed,60906.0,3.0,2,2.0,3,1.0,3,3,2,1.0,1,2,290,"Decent functionality, learning curve is moderate."
+R0112,36.0,Male,Associate Degree,Full-time,81124.0,9.0,3,3.0,2,3.0,2,6,4,3.0,2,3,309,"Good tool, though has room for occasional UX improvements."
+R0113,28.0,Male,Bachelor's,Self-employed,80801.0,5.0,4,4.0,3,2.0,2,5,3,3.0,4,2,253,"Fair product overall, would love to see more automation options."
+R0114,18.0,Prefer not to say,Student,Student,25319.0,0.0,3,2.0,2,4.0,4,6,2,3.0,2,3,300,
+R0115,48.0,Male,Associate Degree,Part-time,24073.0,27.0,5,4.0,4,5.0,5,9,5,5.0,5,4,434,Very satisfied with the ease of use and clean user interface.
+R0116,30.0,Prefer not to say,Bachelor's,Part-time,74885.0,10.0,5,4.0,3,5.0,5,7,5,4.0,3,5,299,"Decent functionality, learning curve is moderate."
+R0117,33.0,Female,Associate Degree,Self-employed,106778.0,3.0,2,2.0,2,3.0,1,4,1,2.0,1,3,386,Really liked the quick responsiveness and customer support.
+R0118,39.0,Non-Binary,Master's,Full-time,77221.0,13.0,5,5.0,4,5.0,5,10,5,4.0,4,4,253,"Fair product overall, would love to see more automation options."
+R0119,24.0,Female,Doctorate,Full-time,66419.0,3.0,2,2.0,3,3.0,4,6,4,3.0,3,2,367,"Solid interface, helps our organization save considerable time."
+R0120,34.0,Non-Binary,Doctorate,Full-time,99587.0,14.0,2,2.0,1,2.0,2,4,3,2.0,2,2,368,"Fair product overall, would love to see more automation options."
+R0121,34.0,Prefer not to say,Doctorate,Part-time,131894.0,10.0,2,4.0,3,2.0,3,5,4,3.0,3,2,364,
+R0122,29.0,Non-Binary,Doctorate,Self-employed,121499.0,9.0,2,1.0,3,2.0,2,4,1,3.0,2,3,412,Very satisfied with the ease of use and clean user interface.
+R0123,53.0,Female,Bachelor's,Part-time,72226.0,22.0,5,5.0,5,5.0,4,9,4,5.0,5,5,398,
+R0124,18.0,Female,High School,Unemployed,9703.0,2.0,4,5.0,3,5.0,3,8,4,4.0,4,3,387,"Decent functionality, learning curve is moderate."
+R0125,18.0,Non-Binary,Bachelor's,Part-time,19591.0,2.0,3,3.0,5,3.0,4,8,5,3.0,4,4,308,"Solid interface, helps our organization save considerable time."
+R0126,18.0,Non-Binary,Student,Part-time,25344.0,1.0,2,2.0,3,2.0,4,6,2,4.0,3,4,361,Really liked the quick responsiveness and customer support.
+R0127,24.0,Non-Binary,Doctorate,Full-time,87297.0,4.0,3,3.0,1,2.0,3,3,1,1.0,1,1,260,The platform experience is very smooth and intuitive.
+R0128,54.0,Non-Binary,Doctorate,Self-employed,104486.0,27.0,4,5.0,4,4.0,5,10,5,5.0,5,5,311,"Average experience, meets basic expectations for survey needs."
+R0129,18.0,Female,High School,Part-time,29247.0,0.0,5,5.0,5,5.0,4,9,4,5.0,5,4,421,"Decent functionality, learning curve is moderate."
+R0130,37.0,Male,Doctorate,Full-time,81968.0,7.0,5,3.0,4,5.0,4,7,4,3.0,5,5,192,
+R0131,24.0,Non-Binary,Bachelor's,Part-time,72284.0,4.0,5,5.0,3,3.0,5,8,5,3.0,3,3,336,
+R0132,36.0,Non-Binary,Master's,Part-time,82558.0,15.0,5,4.0,5,5.0,5,10,5,5.0,5,4,430,Support response time could definitely be faster.
+R0133,37.0,Prefer not to say,Doctorate,Self-employed,67174.0,4.0,1,1.0,2,2.0,2,4,1,2.0,3,1,244,Pricing is somewhat high for the current feature set provided.
+R0134,18.0,Non-Binary,Student,Part-time,21792.0,3.0,4,5.0,5,3.0,4,7,4,3.0,4,4,372,
+R0135,18.0,Female,High School,Part-time,7838.0,3.0,4,3.0,2,2.0,3,6,2,2.0,3,4,416,Very satisfied with the ease of use and clean user interface.
+R0136,36.0,Prefer not to say,Bachelor's,Full-time,126184.0,14.0,5,4.0,4,5.0,5,9,4,5.0,5,5,346,Support response time could definitely be faster.
+R0137,51.0,Prefer not to say,Doctorate,Part-time,79249.0,2.0,2,3.0,2,3.0,4,6,3,3.0,2,3,409,
+R0138,45.0,Male,Doctorate,Part-time,79152.0,11.0,3,4.0,3,4.0,3,5,2,2.0,3,3,278,"Good tool, though has room for occasional UX improvements."
+R0139,31.0,Non-Binary,Master's,Full-time,112226.0,11.0,5,5.0,4,4.0,4,9,5,5.0,5,5,392,Frequent minor glitches and difficult navigation on mobile.
+R0140,29.0,Male,Doctorate,Part-time,66442.0,9.0,4,5.0,5,4.0,5,8,5,5.0,5,4,236,Very satisfied with the ease of use and clean user interface.
+R0141,49.0,Prefer not to say,Bachelor's,Self-employed,97151.0,12.0,1,2.0,3,2.0,3,3,3,2.0,2,3,331,Frequent minor glitches and difficult navigation on mobile.
+R0142,36.0,Male,Bachelor's,Part-time,20728.0,16.0,5,5.0,5,5.0,4,7,5,3.0,3,5,310,Really liked the quick responsiveness and customer support.
+R0143,48.0,Male,Bachelor's,Self-employed,99538.0,12.0,4,5.0,5,4.0,5,10,5,5.0,4,5,359,
+R0144,33.0,Male,Doctorate,Part-time,94910.0,13.0,5,5.0,4,5.0,5,10,5,5.0,5,5,323,Pricing is somewhat high for the current feature set provided.
+R0145,18.0,Non-Binary,Student,Part-time,29500.0,1.0,4,5.0,4,3.0,4,8,5,3.0,5,5,215,"Fair product overall, would love to see more automation options."
+R0146,33.0,Non-Binary,Doctorate,Self-employed,42388.0,5.0,5,5.0,5,5.0,5,9,5,4.0,5,5,380,
+R0147,38.0,Prefer not to say,Doctorate,Part-time,51503.0,17.0,3,5.0,4,5.0,5,8,3,3.0,5,5,309,"Solid interface, helps our organization save considerable time."
+R0148,22.0,Female,Student,Unemployed,27419.0,1.0,1,1.0,1,2.0,2,4,1,3.0,1,1,463,"Great features overall, highly recommend for team workflows."
+R0149,30.0,Prefer not to say,Associate Degree,Self-employed,63832.0,10.0,4,4.0,4,5.0,3,7,5,5.0,3,5,311,The platform experience is very smooth and intuitive.
+R0150,25.0,Male,Associate Degree,Full-time,61024.0,3.0,3,3.0,2,4.0,3,5,2,3.0,4,4,253,
+R0151,31.0,Non-Binary,Doctorate,Self-employed,76436.0,11.0,5,5.0,4,5.0,5,10,4,4.0,5,4,203,Support response time could definitely be faster.
+R0152,32.0,Non-Binary,Master's,Full-time,76053.0,12.0,4,5.0,5,3.0,3,8,4,5.0,4,3,370,Really liked the quick responsiveness and customer support.
+R0153,47.0,Male,Master's,Self-employed,96283.0,12.0,3,4.0,4,3.0,4,8,4,4.0,5,5,302,Very satisfied with the ease of use and clean user interface.
+R0154,25.0,Non-Binary,Master's,Full-time,89487.0,5.0,3,3.0,2,3.0,4,6,4,2.0,4,3,307,"Solid interface, helps our organization save considerable time."
+R0155,20.0,Male,High School,Part-time,17113.0,1.0,5,5.0,5,5.0,5,10,5,5.0,4,4,249,Frequent minor glitches and difficult navigation on mobile.
+R0156,49.0,Female,Associate Degree,Part-time,116124.0,24.0,3,5.0,3,3.0,5,7,5,5.0,3,3,325,"Decent functionality, learning curve is moderate."
+R0157,40.0,Prefer not to say,Bachelor's,Part-time,82781.0,8.0,3,2.0,1,3.0,2,3,2,1.0,3,2,524,The platform experience is very smooth and intuitive.
+R0158,46.0,Prefer not to say,Doctorate,Part-time,71802.0,2.0,5,4.0,5,4.0,5,9,4,5.0,5,5,282,
+R0159,18.0,Female,High School,Part-time,11731.0,0.0,4,3.0,3,5.0,5,8,4,4.0,4,4,352,Support response time could definitely be faster.
+R0160,31.0,Male,Doctorate,Full-time,73805.0,7.0,5,5.0,4,5.0,4,9,4,5.0,5,5,276,"Average experience, meets basic expectations for survey needs."
+R0161,26.0,Prefer not to say,Master's,Full-time,55669.0,6.0,3,4.0,3,5.0,3,7,5,4.0,5,3,318,
+R0162,36.0,Female,Bachelor's,Part-time,97764.0,3.0,5,5.0,5,4.0,4,9,5,5.0,4,5,403,
+R0163,41.0,Female,Master's,Part-time,53150.0,11.0,5,5.0,4,5.0,5,8,3,4.0,3,5,339,"Average experience, meets basic expectations for survey needs."
+R0164,60.0,Non-Binary,Doctorate,Full-time,100363.0,19.0,5,4.0,5,5.0,5,10,4,5.0,5,5,313,"Decent functionality, learning curve is moderate."
+R0165,51.0,Non-Binary,Associate Degree,Self-employed,65298.0,6.0,4,3.0,5,4.0,3,7,4,5.0,3,4,299,"Decent functionality, learning curve is moderate."
+R0166,49.0,Prefer not to say,Associate Degree,Part-time,42258.0,18.0,4,3.0,4,3.0,4,7,4,4.0,3,5,225,"Solid interface, helps our organization save considerable time."
+R0167,44.0,Female,Doctorate,Self-employed,75692.0,23.0,5,4.0,4,4.0,5,9,5,4.0,5,5,347,The platform experience is very smooth and intuitive.
+R0168,30.0,Male,Master's,Part-time,69037.0,5.0,2,1.0,3,3.0,3,3,2,1.0,3,2,312,"Average experience, meets basic expectations for survey needs."
+R0169,27.0,Prefer not to say,Doctorate,Self-employed,65452.0,7.0,5,4.0,4,3.0,5,8,4,3.0,4,4,315,Frequent minor glitches and difficult navigation on mobile.
+R0170,24.0,Male,Master's,Full-time,61370.0,4.0,5,5.0,5,5.0,5,9,4,5.0,4,5,189,"Solid interface, helps our organization save considerable time."
+R0171,41.0,Prefer not to say,Doctorate,Self-employed,84756.0,21.0,3,4.0,4,4.0,3,6,2,4.0,3,2,334,
+R0172,36.0,Prefer not to say,Master's,Part-time,81839.0,16.0,4,2.0,2,4.0,2,5,3,2.0,4,2,296,
+R0173,28.0,Male,Bachelor's,Full-time,88207.0,8.0,5,4.0,5,5.0,5,10,5,5.0,4,4,352,"Average experience, meets basic expectations for survey needs."
+R0174,56.0,Female,Bachelor's,Part-time,115490.0,25.0,5,4.0,3,5.0,5,8,3,3.0,3,5,395,
+R0175,25.0,Male,Doctorate,Self-employed,60886.0,5.0,3,2.0,3,3.0,3,5,4,2.0,3,4,279,Really liked the quick responsiveness and customer support.
+R0176,37.0,Female,Bachelor's,Self-employed,20000.0,14.0,5,5.0,4,5.0,4,9,4,5.0,5,5,312,Frequent minor glitches and difficult navigation on mobile.
+R0177,30.0,Female,Bachelor's,Full-time,36892.0,8.0,4,4.0,3,3.0,2,5,4,3.0,4,4,387,"Great features overall, highly recommend for team workflows."
+R0178,21.0,Non-Binary,High School,Student,17028.0,1.0,4,3.0,2,3.0,2,5,4,3.0,4,4,356,Pricing is somewhat high for the current feature set provided.
+R0179,26.0,Male,Bachelor's,Part-time,76184.0,6.0,3,3.0,4,3.0,3,8,5,5.0,5,4,288,"Good tool, though has room for occasional UX improvements."
+R0180,29.0,Female,Doctorate,Self-employed,100157.0,9.0,4,5.0,4,4.0,3,8,3,5.0,4,3,305,Really liked the quick responsiveness and customer support.
+R0181,43.0,Non-Binary,Master's,Self-employed,46757.0,23.0,4,2.0,4,3.0,3,6,2,2.0,2,3,371,Very satisfied with the ease of use and clean user interface.
+R0182,49.0,Female,Master's,Full-time,20000.0,7.0,5,5.0,5,5.0,5,9,4,4.0,5,5,292,
+R0183,40.0,Non-Binary,Associate Degree,Full-time,69923.0,11.0,5,4.0,5,5.0,4,9,5,5.0,4,4,362,
+R0184,27.0,Non-Binary,Associate Degree,Full-time,77164.0,4.0,4,4.0,4,4.0,4,7,4,4.0,3,5,330,Frequent minor glitches and difficult navigation on mobile.
+R0185,46.0,Male,Associate Degree,Full-time,81360.0,6.0,3,4.0,4,5.0,4,8,4,4.0,4,5,360,"Great features overall, highly recommend for team workflows."
+R0186,29.0,Non-Binary,Doctorate,Part-time,62809.0,9.0,4,4.0,3,4.0,4,8,5,5.0,5,4,314,"Solid interface, helps our organization save considerable time."
+R0187,38.0,Non-Binary,Associate Degree,Self-employed,64475.0,18.0,3,3.0,2,4.0,2,5,4,4.0,2,4,357,Pricing is somewhat high for the current feature set provided.
+R0188,56.0,Male,Associate Degree,Self-employed,96778.0,28.0,1,2.0,3,2.0,1,4,1,2.0,3,1,320,"Average experience, meets basic expectations for survey needs."
+R0189,47.0,Female,Associate Degree,Part-time,64798.0,17.0,5,5.0,5,5.0,5,9,5,5.0,5,5,217,Really liked the quick responsiveness and customer support.
+R0190,22.0,Female,High School,Unemployed,16566.0,2.0,5,5.0,3,5.0,5,8,4,4.0,3,3,403,
+R0191,24.0,Male,Master's,Self-employed,35493.0,4.0,5,5.0,5,5.0,5,9,5,4.0,5,4,340,
+R0192,31.0,Female,Bachelor's,Part-time,95577.0,6.0,4,4.0,4,3.0,5,8,4,4.0,3,4,393,"Fair product overall, would love to see more automation options."
+R0193,35.0,Non-Binary,Bachelor's,Self-employed,52879.0,3.0,4,2.0,2,3.0,4,5,4,2.0,4,2,357,"Decent functionality, learning curve is moderate."
+R0194,35.0,Male,Doctorate,Part-time,89223.0,15.0,4,5.0,5,4.0,4,10,5,4.0,5,5,287,"Fair product overall, would love to see more automation options."
+R0195,29.0,Prefer not to say,Associate Degree,Full-time,87734.0,9.0,3,4.0,5,3.0,5,7,5,3.0,4,4,414,
+R0196,44.0,Female,Doctorate,Part-time,77051.0,24.0,5,5.0,5,5.0,5,10,5,4.0,5,5,310,Frequent minor glitches and difficult navigation on mobile.
+R0197,38.0,Male,Doctorate,Part-time,47715.0,18.0,4,2.0,3,2.0,2,6,2,2.0,3,4,290,
+R0198,50.0,Prefer not to say,Associate Degree,Part-time,85050.0,6.0,5,5.0,4,5.0,5,9,5,4.0,5,5,319,
+R0199,43.0,Non-Binary,Associate Degree,Part-time,107174.0,3.0,3,2.0,3,2.0,2,6,4,4.0,4,3,313,"Fair product overall, would love to see more automation options."
+R0200,29.0,Prefer not to say,Associate Degree,Self-employed,61183.0,7.0,4,2.0,2,3.0,2,6,2,4.0,3,2,397,Frequent minor glitches and difficult navigation on mobile.
+R0201,44.0,Prefer not to say,Bachelor's,Part-time,109647.0,5.0,5,4.0,5,3.0,5,8,5,3.0,4,3,400,Support response time could definitely be faster.
+R0202,18.0,Male,Bachelor's,Student,13642.0,3.0,4,3.0,4,3.0,3,7,5,5.0,5,4,356,Frequent minor glitches and difficult navigation on mobile.
+R0203,18.0,Prefer not to say,High School,Unemployed,16550.0,1.0,2,2.0,2,4.0,3,6,4,4.0,2,3,429,Very satisfied with the ease of use and clean user interface.
+R0204,35.0,Non-Binary,Doctorate,Part-time,141089.0,15.0,1,1.0,2,1.0,2,3,3,1.0,1,1,327,"Solid interface, helps our organization save considerable time."
+R0205,34.0,Prefer not to say,Associate Degree,Full-time,119554.0,14.0,2,3.0,2,2.0,2,3,3,1.0,2,3,375,Pricing is somewhat high for the current feature set provided.
+R0206,36.0,Non-Binary,Associate Degree,Self-employed,86052.0,12.0,4,5.0,4,5.0,5,10,4,5.0,5,4,355,"Solid interface, helps our organization save considerable time."
+R0207,21.0,Prefer not to say,Bachelor's,Part-time,20167.0,2.0,5,5.0,3,5.0,4,8,5,3.0,3,3,435,"Fair product overall, would love to see more automation options."
+R0208,28.0,Female,Bachelor's,Full-time,50259.0,8.0,4,5.0,4,5.0,4,10,4,5.0,4,5,332,Really liked the quick responsiveness and customer support.
+R0209,34.0,Non-Binary,Master's,Full-time,102354.0,14.0,2,3.0,3,1.0,2,3,3,1.0,1,1,238,"Great features overall, highly recommend for team workflows."
+R0210,50.0,Male,Associate Degree,Full-time,71049.0,2.0,2,1.0,2,3.0,1,4,1,1.0,2,1,314,Really liked the quick responsiveness and customer support.
+R0211,22.0,Female,Bachelor's,Part-time,18434.0,2.0,4,3.0,5,5.0,3,7,5,5.0,3,5,240,"Fair product overall, would love to see more automation options."
+R0212,31.0,Non-Binary,Master's,Part-time,90703.0,11.0,4,5.0,5,4.0,3,7,3,3.0,3,5,416,"Good tool, though has room for occasional UX improvements."
+R0213,24.0,Prefer not to say,Doctorate,Full-time,37430.0,4.0,5,3.0,3,5.0,5,8,5,3.0,5,4,324,
+R0214,21.0,Male,Student,Part-time,9409.0,2.0,1,1.0,2,2.0,1,3,2,3.0,3,1,331,The platform experience is very smooth and intuitive.
+R0215,18.0,Non-Binary,Bachelor's,Student,27871.0,3.0,4,3.0,3,4.0,4,5,3,2.0,2,4,336,
+R0216,45.0,Non-Binary,Master's,Full-time,28877.0,3.0,3,4.0,3,4.0,4,6,3,4.0,3,2,278,"Decent functionality, learning curve is moderate."
+R0217,39.0,Male,Doctorate,Full-time,55022.0,11.0,4,2.0,2,4.0,3,6,4,4.0,4,4,330,Very satisfied with the ease of use and clean user interface.
+R0218,34.0,Prefer not to say,Master's,Full-time,78956.0,9.0,3,2.0,3,4.0,4,5,3,4.0,4,4,299,Really liked the quick responsiveness and customer support.
+R0219,35.0,Female,Master's,Part-time,55436.0,2.0,4,4.0,5,5.0,5,8,3,4.0,3,5,380,Very satisfied with the ease of use and clean user interface.
+R0220,32.0,Female,Bachelor's,Self-employed,78875.0,12.0,5,5.0,4,5.0,5,9,5,5.0,5,5,494,
+R0221,21.0,Male,Bachelor's,Student,6642.0,2.0,2,4.0,4,4.0,2,5,4,4.0,2,2,324,The platform experience is very smooth and intuitive.
+R0222,50.0,Male,Bachelor's,Self-employed,20000.0,13.0,4,4.0,4,5.0,5,10,4,5.0,4,5,405,"Good tool, though has room for occasional UX improvements."
+R0223,47.0,Non-Binary,Bachelor's,Part-time,23165.0,13.0,4,4.0,2,2.0,2,5,3,2.0,3,3,319,Very satisfied with the ease of use and clean user interface.
+R0224,29.0,Non-Binary,Bachelor's,Part-time,39812.0,9.0,3,2.0,3,4.0,3,5,3,3.0,4,3,293,"Solid interface, helps our organization save considerable time."
+R0225,21.0,Male,High School,Student,5634.0,3.0,2,4.0,3,4.0,4,5,3,2.0,4,3,445,Pricing is somewhat high for the current feature set provided.
+R0226,39.0,Non-Binary,Bachelor's,Full-time,55683.0,18.0,4,4.0,3,3.0,5,8,3,3.0,3,5,334,"Good tool, though has room for occasional UX improvements."
+R0227,34.0,Prefer not to say,Bachelor's,Part-time,57388.0,5.0,4,5.0,5,4.0,5,9,5,5.0,4,4,296,
+R0228,35.0,Non-Binary,Associate Degree,Part-time,71741.0,15.0,2,2.0,2,2.0,1,3,1,1.0,3,1,370,
+R0229,22.0,Male,Bachelor's,Part-time,10954.0,2.0,4,5.0,5,4.0,5,10,5,5.0,4,4,325,
+R0230,29.0,Non-Binary,Bachelor's,Full-time,92773.0,9.0,3,2.0,2,4.0,2,6,3,4.0,2,4,366,
+R0231,30.0,Male,Bachelor's,Self-employed,103983.0,10.0,5,5.0,5,4.0,4,10,4,4.0,4,4,275,
+R0232,40.0,Male,Master's,Full-time,89827.0,20.0,5,5.0,5,5.0,4,10,4,4.0,4,4,321,"Fair product overall, would love to see more automation options."
+R0233,37.0,Male,Bachelor's,Self-employed,43722.0,5.0,3,2.0,2,4.0,3,6,3,2.0,3,4,395,"Good tool, though has room for occasional UX improvements."
+R0234,31.0,Male,Master's,Self-employed,61931.0,10.0,4,4.0,5,5.0,5,9,5,5.0,5,5,402,"Fair product overall, would love to see more automation options."
+R0235,26.0,Female,Bachelor's,Self-employed,39788.0,6.0,4,3.0,5,5.0,3,7,4,5.0,4,4,246,"Fair product overall, would love to see more automation options."
+R0236,40.0,Non-Binary,Doctorate,Self-employed,42989.0,10.0,3,4.0,5,3.0,3,8,3,4.0,5,4,445,"Solid interface, helps our organization save considerable time."
+R0237,18.0,Male,High School,Student,12361.0,1.0,5,5.0,3,3.0,5,8,4,3.0,3,3,441,Pricing is somewhat high for the current feature set provided.
+R0238,44.0,Non-Binary,Bachelor's,Part-time,74226.0,24.0,5,5.0,3,5.0,3,8,5,4.0,3,4,319,
+R0239,48.0,Female,Master's,Part-time,128880.0,9.0,4,3.0,2,3.0,4,5,2,3.0,4,2,380,"Good tool, though has room for occasional UX improvements."
+R0240,27.0,Female,Bachelor's,Full-time,64546.0,7.0,1,1.0,3,2.0,1,4,3,3.0,2,3,262,
+R0241,35.0,Non-Binary,Doctorate,Full-time,34260.0,7.0,2,3.0,2,3.0,2,3,3,3.0,3,3,373,"Solid interface, helps our organization save considerable time."
+R0242,56.0,Male,Associate Degree,Self-employed,92939.0,25.0,2,1.0,1,3.0,1,4,3,1.0,1,3,311,Frequent minor glitches and difficult navigation on mobile.
+R0243,39.0,Male,Bachelor's,Self-employed,115513.0,6.0,5,3.0,3,4.0,4,7,5,3.0,5,5,434,"Good tool, though has room for occasional UX improvements."
+R0244,22.0,Prefer not to say,High School,Part-time,27860.0,1.0,5,3.0,4,4.0,3,7,3,4.0,4,5,370,"Great features overall, highly recommend for team workflows."
+R0245,18.0,Prefer not to say,Bachelor's,Part-time,17972.0,2.0,5,4.0,5,5.0,5,9,4,5.0,4,4,263,
+R0246,30.0,Non-Binary,Doctorate,Full-time,79963.0,4.0,3,4.0,3,5.0,3,7,4,5.0,5,4,253,"Average experience, meets basic expectations for survey needs."
+R0247,40.0,Male,Associate Degree,Full-time,36899.0,3.0,3,2.0,2,3.0,4,6,4,3.0,3,2,292,
+R0248,48.0,Prefer not to say,Associate Degree,Full-time,52905.0,3.0,3,4.0,3,4.0,5,8,3,3.0,3,3,374,
+R0249,18.0,Non-Binary,High School,Part-time,16901.0,0.0,4,4.0,4,5.0,4,7,5,5.0,4,3,369,"Average experience, meets basic expectations for survey needs."
+R0250,36.0,Non-Binary,Master's,Self-employed,53541.0,3.0,4,4.0,4,3.0,4,7,3,5.0,5,3,382,
+R0251,27.0,Non-Binary,Associate Degree,Part-time,78050.0,7.0,4,5.0,5,5.0,5,10,5,4.0,5,5,493,
+R0252,32.0,Female,Master's,Full-time,103731.0,12.0,4,4.0,4,4.0,4,9,5,4.0,5,5,297,
+R0253,33.0,Male,Doctorate,Self-employed,119270.0,13.0,2,2.0,3,4.0,3,6,3,4.0,3,2,302,Frequent minor glitches and difficult navigation on mobile.
+R0254,53.0,Prefer not to say,Bachelor's,Self-employed,92693.0,6.0,5,5.0,5,3.0,3,7,4,5.0,4,4,306,
+R0255,40.0,Prefer not to say,Associate Degree,Full-time,99313.0,7.0,4,3.0,5,5.0,5,8,3,4.0,4,5,377,
+R0256,18.0,Prefer not to say,Bachelor's,Part-time,14024.0,0.0,4,4.0,4,4.0,5,7,3,3.0,4,5,260,"Good tool, though has room for occasional UX improvements."
+R0257,31.0,Non-Binary,Associate Degree,Part-time,101614.0,11.0,2,3.0,2,3.0,4,6,4,3.0,2,4,347,Really liked the quick responsiveness and customer support.
+R0258,42.0,Non-Binary,Associate Degree,Full-time,90466.0,22.0,4,4.0,2,2.0,2,5,2,2.0,2,3,417,
+R0259,45.0,Non-Binary,Master's,Self-employed,63656.0,13.0,3,4.0,3,4.0,2,5,2,3.0,3,4,377,"Fair product overall, would love to see more automation options."
+R0260,18.0,Non-Binary,Bachelor's,Student,29691.0,2.0,3,1.0,2,1.0,2,3,1,3.0,1,1,336,Support response time could definitely be faster.
+R0261,38.0,Male,Doctorate,Part-time,80192.0,15.0,4,5.0,4,5.0,4,9,5,4.0,4,5,356,Very satisfied with the ease of use and clean user interface.
+R0262,19.0,Non-Binary,Bachelor's,Part-time,27887.0,2.0,5,4.0,5,5.0,5,10,5,4.0,4,5,366,"Good tool, though has room for occasional UX improvements."
+R0263,31.0,Non-Binary,Doctorate,Part-time,103226.0,5.0,4,5.0,5,5.0,5,10,5,5.0,5,5,335,
+R0264,28.0,Male,Master's,Full-time,97162.0,8.0,4,3.0,4,3.0,4,5,4,2.0,4,3,255,Very satisfied with the ease of use and clean user interface.
+R0265,39.0,Prefer not to say,Associate Degree,Self-employed,48937.0,19.0,4,4.0,4,2.0,3,5,4,4.0,4,3,416,Support response time could definitely be faster.
+R0266,31.0,Non-Binary,Doctorate,Full-time,78374.0,11.0,3,1.0,2,1.0,2,3,3,2.0,3,3,364,"Great features overall, highly recommend for team workflows."
+R0267,18.0,Non-Binary,Student,Student,24768.0,1.0,3,5.0,4,4.0,4,8,4,5.0,4,4,401,"Fair product overall, would love to see more automation options."
+R0268,18.0,Female,Student,Unemployed,27149.0,0.0,4,5.0,4,5.0,5,10,5,4.0,4,4,259,"Good tool, though has room for occasional UX improvements."
+R0269,40.0,Prefer not to say,Associate Degree,Full-time,92834.0,12.0,4,2.0,2,3.0,3,5,3,4.0,2,2,342,"Solid interface, helps our organization save considerable time."
+R0270,47.0,Male,Master's,Self-employed,57914.0,27.0,2,2.0,4,3.0,4,6,3,3.0,3,3,309,
+R0271,18.0,Male,Student,Part-time,20687.0,0.0,5,3.0,3,5.0,3,7,3,5.0,4,4,313,
+R0272,49.0,Prefer not to say,Doctorate,Full-time,114489.0,4.0,2,3.0,3,3.0,4,6,3,4.0,2,3,308,"Fair product overall, would love to see more automation options."
+R0273,29.0,Non-Binary,Master's,Full-time,67955.0,9.0,4,4.0,4,5.0,4,9,5,4.0,5,5,259,
+R0274,23.0,Non-Binary,Bachelor's,Self-employed,49896.0,3.0,2,3.0,3,1.0,3,3,3,1.0,3,1,293,
+R0275,33.0,Female,Associate Degree,Self-employed,80855.0,13.0,4,3.0,3,4.0,2,5,4,4.0,4,2,433,Support response time could definitely be faster.
+R0276,23.0,Female,Doctorate,Part-time,99608.0,3.0,1,2.0,1,3.0,3,3,2,1.0,1,2,327,
+R0277,33.0,Male,Doctorate,Part-time,91870.0,8.0,5,4.0,4,3.0,3,8,3,5.0,4,4,272,
+R0278,38.0,Female,Bachelor's,Full-time,79161.0,18.0,5,5.0,4,4.0,5,9,5,5.0,4,5,369,"Fair product overall, would love to see more automation options."
+R0279,37.0,Non-Binary,Doctorate,Self-employed,136382.0,3.0,2,2.0,3,3.0,4,6,3,4.0,2,2,301,The platform experience is very smooth and intuitive.
+R0280,28.0,Female,Master's,Part-time,59421.0,8.0,4,4.0,4,5.0,4,7,4,4.0,3,3,306,"Fair product overall, would love to see more automation options."
+R0281,26.0,Non-Binary,Associate Degree,Part-time,104725.0,6.0,5,5.0,4,4.0,4,9,4,4.0,5,5,425,Frequent minor glitches and difficult navigation on mobile.
+R0282,27.0,Prefer not to say,Master's,Part-time,54191.0,7.0,3,4.0,2,4.0,4,5,3,3.0,2,3,368,Really liked the quick responsiveness and customer support.
+R0283,27.0,Non-Binary,Doctorate,Full-time,90823.0,7.0,4,4.0,4,4.0,4,5,4,3.0,4,4,352,Frequent minor glitches and difficult navigation on mobile.
+R0284,18.0,Female,Bachelor's,Unemployed,19823.0,1.0,5,5.0,5,5.0,5,9,5,5.0,4,4,289,"Great features overall, highly recommend for team workflows."
+R0285,35.0,Prefer not to say,Associate Degree,Full-time,65936.0,4.0,3,3.0,2,3.0,3,5,4,2.0,4,4,375,"Solid interface, helps our organization save considerable time."
+R0286,39.0,Female,Associate Degree,Self-employed,102090.0,19.0,5,4.0,5,5.0,5,9,5,5.0,5,4,288,
+R0287,35.0,Prefer not to say,Bachelor's,Part-time,31286.0,15.0,2,4.0,4,4.0,3,5,4,4.0,3,3,264,The platform experience is very smooth and intuitive.
+R0288,43.0,Male,Associate Degree,Self-employed,51232.0,19.0,4,4.0,3,4.0,4,6,4,3.0,2,2,289,"Solid interface, helps our organization save considerable time."
+R0289,33.0,Female,Doctorate,Self-employed,92369.0,13.0,2,3.0,3,2.0,3,3,1,1.0,2,1,276,Pricing is somewhat high for the current feature set provided.
+R0290,18.0,Prefer not to say,High School,Part-time,19810.0,1.0,3,4.0,3,4.0,3,8,3,4.0,3,5,287,Frequent minor glitches and difficult navigation on mobile.
+R0291,28.0,Female,Associate Degree,Self-employed,101104.0,8.0,5,4.0,5,4.0,5,9,5,5.0,5,5,380,"Great features overall, highly recommend for team workflows."
+R0292,54.0,Male,Master's,Full-time,89598.0,14.0,3,3.0,2,3.0,2,4,3,3.0,1,2,318,"Good tool, though has room for occasional UX improvements."
+R0293,40.0,Non-Binary,Associate Degree,Full-time,102717.0,6.0,5,5.0,5,5.0,5,10,5,5.0,5,5,389,
+R0294,39.0,Male,Doctorate,Part-time,101666.0,13.0,1,3.0,3,1.0,3,4,3,1.0,2,3,410,Frequent minor glitches and difficult navigation on mobile.
+R0295,49.0,Prefer not to say,Doctorate,Self-employed,91217.0,27.0,4,2.0,2,3.0,2,5,4,2.0,2,3,329,"Great features overall, highly recommend for team workflows."
+R0296,35.0,Non-Binary,Doctorate,Full-time,105162.0,15.0,4,3.0,2,4.0,2,6,3,2.0,4,4,290,"Solid interface, helps our organization save considerable time."
+R0297,38.0,Prefer not to say,Master's,Part-time,65166.0,18.0,4,3.0,4,4.0,2,6,3,3.0,4,3,341,The platform experience is very smooth and intuitive.
+R0298,48.0,Female,Doctorate,Full-time,79777.0,21.0,3,2.0,4,4.0,4,6,4,4.0,4,4,342,
+R0299,19.0,Male,Bachelor's,Part-time,20850.0,1.0,1,1.0,1,3.0,3,3,2,1.0,2,2,384,"Great features overall, highly recommend for team workflows."
+R0300,50.0,Male,Doctorate,Full-time,80340.0,12.0,5,4.0,4,4.0,5,9,5,5.0,5,5,355,Frequent minor glitches and difficult navigation on mobile.
+R0301,29.0,Non-Binary,Bachelor's,Part-time,88450.0,9.0,4,4.0,5,4.0,5,9,5,5.0,5,5,342,
+R0302,47.0,Male,Master's,Part-time,38962.0,12.0,4,4.0,3,5.0,5,8,5,5.0,3,3,350,"Fair product overall, would love to see more automation options."
+R0303,38.0,Male,Master's,Full-time,70340.0,18.0,4,3.0,4,4.0,5,8,3,5.0,4,5,315,"Fair product overall, would love to see more automation options."
+R0304,30.0,Prefer not to say,Bachelor's,Self-employed,79365.0,10.0,1,2.0,3,1.0,1,3,3,3.0,1,3,231,
+R0305,44.0,Male,Associate Degree,Full-time,62996.0,8.0,5,5.0,5,5.0,4,9,4,5.0,5,5,347,
+R0306,38.0,Female,Bachelor's,Full-time,61854.0,18.0,5,3.0,5,3.0,4,8,4,4.0,5,4,332,The platform experience is very smooth and intuitive.
+R0307,18.0,Prefer not to say,Student,Student,24260.0,0.0,3,3.0,1,3.0,3,3,3,1.0,2,3,306,
+R0308,54.0,Non-Binary,Bachelor's,Self-employed,38799.0,26.0,5,5.0,5,4.0,5,9,5,4.0,4,5,208,"Decent functionality, learning curve is moderate."
+R0309,38.0,Non-Binary,Master's,Self-employed,62448.0,18.0,4,4.0,3,2.0,4,5,2,2.0,2,4,278,"Decent functionality, learning curve is moderate."
+R0310,41.0,Female,Doctorate,Full-time,81095.0,21.0,3,2.0,1,2.0,3,3,1,1.0,1,3,306,"Solid interface, helps our organization save considerable time."
+R0311,19.0,Female,High School,Unemployed,28771.0,0.0,4,3.0,4,4.0,2,6,4,2.0,3,2,392,
+R0312,31.0,Prefer not to say,Doctorate,Self-employed,46326.0,6.0,3,1.0,1,2.0,3,3,1,2.0,2,2,333,Support response time could definitely be faster.
+R0313,40.0,Non-Binary,Master's,Part-time,44318.0,20.0,4,4.0,3,3.0,4,7,3,5.0,5,5,439,"Good tool, though has room for occasional UX improvements."
+R0314,43.0,Male,Doctorate,Self-employed,69835.0,16.0,5,5.0,5,5.0,4,9,5,5.0,4,5,297,"Great features overall, highly recommend for team workflows."
+R0315,26.0,Male,Doctorate,Part-time,76855.0,6.0,1,3.0,1,1.0,3,3,3,3.0,2,3,326,
+R0316,44.0,Female,Doctorate,Part-time,66425.0,24.0,5,5.0,4,5.0,5,9,5,5.0,5,4,370,"Decent functionality, learning curve is moderate."
+R0317,33.0,Female,Associate Degree,Self-employed,81741.0,13.0,4,2.0,4,4.0,2,5,3,2.0,2,4,326,Support response time could definitely be faster.
+R0318,41.0,Male,Associate Degree,Self-employed,93063.0,3.0,4,3.0,3,4.0,4,7,3,5.0,3,5,367,"Good tool, though has room for occasional UX improvements."
+R0319,40.0,Prefer not to say,Associate Degree,Self-employed,51390.0,20.0,2,4.0,3,2.0,4,6,4,3.0,4,4,359,"Average experience, meets basic expectations for survey needs."
+R0320,47.0,Prefer not to say,Doctorate,Part-time,87285.0,22.0,2,4.0,3,3.0,2,6,3,3.0,3,3,278,The platform experience is very smooth and intuitive.
+R0321,33.0,Male,Associate Degree,Full-time,84374.0,9.0,4,4.0,3,2.0,2,5,2,3.0,4,4,294,Support response time could definitely be faster.
+R0322,19.0,Male,Bachelor's,Part-time,17289.0,0.0,5,5.0,5,4.0,5,9,5,5.0,4,4,321,
+R0323,35.0,Male,Master's,Part-time,57973.0,15.0,4,2.0,2,2.0,3,5,4,3.0,4,4,390,Pricing is somewhat high for the current feature set provided.
+R0324,26.0,Non-Binary,Bachelor's,Full-time,63845.0,6.0,5,5.0,4,4.0,5,9,5,4.0,5,5,226,"Great features overall, highly recommend for team workflows."
+R0325,29.0,Non-Binary,Associate Degree,Part-time,20000.0,9.0,2,3.0,3,2.0,2,5,2,4.0,4,4,244,"Great features overall, highly recommend for team workflows."
+R0326,42.0,Female,Master's,Self-employed,94645.0,22.0,5,4.0,5,5.0,4,9,5,5.0,4,5,365,The platform experience is very smooth and intuitive.
+R0327,23.0,Prefer not to say,Associate Degree,Self-employed,73807.0,3.0,4,4.0,3,2.0,3,6,3,4.0,4,4,339,"Average experience, meets basic expectations for survey needs."
+R0328,21.0,Male,Bachelor's,Part-time,20453.0,1.0,2,3.0,4,4.0,3,6,2,2.0,4,4,371,Frequent minor glitches and difficult navigation on mobile.
+R0329,53.0,Female,Bachelor's,Self-employed,53092.0,22.0,5,4.0,4,4.0,3,7,4,5.0,5,4,342,
+R0330,31.0,Prefer not to say,Doctorate,Part-time,72846.0,10.0,2,1.0,2,3.0,3,4,1,2.0,3,3,329,Very satisfied with the ease of use and clean user interface.
+R0331,25.0,Non-Binary,Associate Degree,Part-time,79885.0,5.0,4,2.0,4,2.0,3,5,2,2.0,4,3,276,"Decent functionality, learning curve is moderate."
+R0332,44.0,Female,Master's,Self-employed,90582.0,22.0,2,2.0,3,4.0,3,5,2,3.0,2,3,310,
+R0333,29.0,Female,Associate Degree,Self-employed,81887.0,9.0,3,2.0,3,3.0,1,3,3,2.0,2,1,292,
+R0334,53.0,Non-Binary,Master's,Full-time,83948.0,27.0,5,5.0,5,4.0,5,9,5,4.0,5,4,363,"Great features overall, highly recommend for team workflows."
+R0335,41.0,Female,Doctorate,Self-employed,60513.0,13.0,2,2.0,3,1.0,3,3,3,3.0,1,1,405,Pricing is somewhat high for the current feature set provided.
+R0336,35.0,Non-Binary,Doctorate,Self-employed,98753.0,9.0,4,5.0,5,5.0,4,10,4,5.0,5,4,328,"Decent functionality, learning curve is moderate."
+R0337,48.0,Non-Binary,Doctorate,Full-time,85033.0,27.0,5,5.0,5,5.0,5,10,5,5.0,5,4,470,"Fair product overall, would love to see more automation options."
+R0338,29.0,Prefer not to say,Bachelor's,Self-employed,80113.0,5.0,3,4.0,5,3.0,5,7,4,4.0,4,5,278,Pricing is somewhat high for the current feature set provided.
+R0339,28.0,Non-Binary,Master's,Self-employed,90467.0,4.0,5,5.0,5,4.0,5,9,5,5.0,5,4,407,Very satisfied with the ease of use and clean user interface.
+R0340,66.0,Male,Other,Retired,68152.0,40.0,1,1.0,3,1.0,2,3,1,1.0,1,3,334,Really liked the quick responsiveness and customer support.
+R0341,34.0,Female,Bachelor's,Part-time,78000.0,14.0,5,4.0,5,4.0,5,10,5,5.0,5,5,376,"Fair product overall, would love to see more automation options."
+R0342,22.0,Male,Student,Part-time,6804.0,3.0,5,3.0,3,5.0,4,8,5,3.0,5,4,405,Support response time could definitely be faster.
+R0343,32.0,Male,Associate Degree,Full-time,98321.0,12.0,5,5.0,5,4.0,4,9,5,5.0,4,5,392,Very satisfied with the ease of use and clean user interface.
+R0344,18.0,Male,Student,Part-time,14275.0,1.0,4,5.0,4,4.0,3,8,4,3.0,4,5,285,"Good tool, though has room for occasional UX improvements."
+R0345,36.0,Prefer not to say,Doctorate,Self-employed,101177.0,7.0,4,5.0,5,4.0,4,10,4,5.0,5,5,441,
+R0346,28.0,Male,Associate Degree,Full-time,101967.0,7.0,5,4.0,5,5.0,5,10,5,5.0,5,5,337,The platform experience is very smooth and intuitive.
+R0347,32.0,Prefer not to say,Bachelor's,Part-time,97091.0,7.0,2,3.0,3,4.0,2,6,4,3.0,3,3,379,"Decent functionality, learning curve is moderate."
+R0348,18.0,Non-Binary,Bachelor's,Student,27809.0,3.0,3,4.0,4,2.0,4,5,3,3.0,3,4,371,Pricing is somewhat high for the current feature set provided.
+R0349,20.0,Prefer not to say,High School,Part-time,20789.0,2.0,5,4.0,4,5.0,5,10,5,5.0,5,5,302,Really liked the quick responsiveness and customer support.
+R0350,38.0,Female,Master's,Self-employed,87350.0,9.0,4,5.0,4,5.0,4,8,4,4.0,4,5,355,"Fair product overall, would love to see more automation options."
+R0351,27.0,Prefer not to say,Master's,Full-time,58209.0,7.0,2,4.0,2,4.0,3,5,2,2.0,3,2,338,
+R0352,46.0,Prefer not to say,Bachelor's,Full-time,88590.0,26.0,5,4.0,4,5.0,5,9,4,5.0,5,5,317,
+R0353,42.0,Non-Binary,Associate Degree,Part-time,20000.0,6.0,5,3.0,3,3.0,5,8,4,4.0,4,5,408,"Decent functionality, learning curve is moderate."
+R0354,18.0,Prefer not to say,High School,Unemployed,9088.0,1.0,5,5.0,5,5.0,5,10,5,5.0,5,5,362,"Good tool, though has room for occasional UX improvements."
+R0355,33.0,Prefer not to say,Master's,Full-time,95182.0,13.0,4,4.0,4,3.0,4,7,3,5.0,3,4,265,
+R0356,46.0,Female,Associate Degree,Self-employed,57298.0,11.0,3,3.0,4,2.0,2,6,2,3.0,4,3,246,"Great features overall, highly recommend for team workflows."
+R0357,31.0,Prefer not to say,Associate Degree,Full-time,22621.0,10.0,3,4.0,2,4.0,4,6,3,4.0,4,4,355,"Average experience, meets basic expectations for survey needs."
+R0358,31.0,Male,Bachelor's,Full-time,105842.0,6.0,3,5.0,4,5.0,4,8,5,5.0,4,3,378,"Great features overall, highly recommend for team workflows."
+R0359,18.0,Female,Student,Student,22669.0,1.0,3,3.0,2,4.0,3,5,2,2.0,2,2,319,"Good tool, though has room for occasional UX improvements."
+R0360,30.0,Prefer not to say,Doctorate,Self-employed,66959.0,10.0,5,4.0,5,4.0,4,9,5,5.0,4,5,464,"Solid interface, helps our organization save considerable time."
+R0361,38.0,Non-Binary,Associate Degree,Full-time,85751.0,5.0,4,2.0,3,3.0,2,5,2,3.0,4,2,401,"Solid interface, helps our organization save considerable time."
+R0362,36.0,Prefer not to say,Associate Degree,Part-time,68523.0,11.0,3,5.0,5,3.0,5,7,4,4.0,5,4,328,
+R0363,33.0,Female,Master's,Full-time,74069.0,9.0,2,2.0,1,1.0,2,3,2,1.0,1,1,383,Pricing is somewhat high for the current feature set provided.
+R0364,34.0,Prefer not to say,Master's,Self-employed,93316.0,14.0,2,2.0,3,2.0,4,6,4,2.0,2,3,335,Pricing is somewhat high for the current feature set provided.
+R0365,34.0,Female,Master's,Self-employed,25044.0,9.0,5,5.0,4,4.0,5,7,3,5.0,4,4,394,Very satisfied with the ease of use and clean user interface.
+R0366,37.0,Female,Associate Degree,Part-time,99950.0,16.0,5,5.0,5,5.0,4,9,5,5.0,5,5,166,Frequent minor glitches and difficult navigation on mobile.
+R0367,56.0,Male,Bachelor's,Part-time,71510.0,6.0,5,5.0,5,5.0,5,9,5,5.0,5,5,406,
+R0368,22.0,Female,Student,Part-time,10046.0,1.0,5,3.0,5,5.0,4,7,5,5.0,4,5,356,
+R0369,26.0,Non-Binary,Doctorate,Self-employed,101827.0,6.0,3,3.0,5,5.0,3,7,3,3.0,3,3,330,
+R0370,40.0,Male,Bachelor's,Full-time,52071.0,20.0,2,3.0,2,3.0,3,4,1,2.0,1,3,338,The platform experience is very smooth and intuitive.
+R0371,56.0,Male,Associate Degree,Full-time,99074.0,16.0,4,2.0,3,4.0,4,6,3,4.0,2,4,358,
+R0372,29.0,Female,Bachelor's,Self-employed,76687.0,4.0,5,3.0,3,5.0,3,8,3,3.0,5,5,351,
+R0373,38.0,Male,Associate Degree,Part-time,48083.0,5.0,4,4.0,3,4.0,3,6,2,2.0,2,4,380,"Good tool, though has room for occasional UX improvements."
+R0374,22.0,Male,Student,Unemployed,21280.0,3.0,4,5.0,4,4.0,4,8,5,4.0,5,3,437,"Solid interface, helps our organization save considerable time."
+R0375,37.0,Prefer not to say,Doctorate,Self-employed,56143.0,16.0,5,4.0,5,4.0,5,9,5,4.0,5,4,336,"Solid interface, helps our organization save considerable time."
+R0376,37.0,Male,Doctorate,Full-time,83033.0,17.0,4,3.0,4,4.0,4,5,2,2.0,3,3,365,
+R0377,51.0,Non-Binary,Doctorate,Part-time,86338.0,9.0,4,4.0,3,5.0,4,7,5,3.0,5,4,325,"Great features overall, highly recommend for team workflows."
+R0378,44.0,Prefer not to say,Bachelor's,Part-time,104736.0,22.0,3,5.0,5,4.0,3,7,4,4.0,4,4,266,Really liked the quick responsiveness and customer support.
+R0379,40.0,Male,Bachelor's,Part-time,92529.0,20.0,2,1.0,2,3.0,1,4,3,3.0,1,2,322,"Solid interface, helps our organization save considerable time."
+R0380,49.0,Male,Bachelor's,Part-time,71248.0,25.0,5,5.0,5,5.0,4,9,5,5.0,5,4,347,
+R0381,32.0,Female,Associate Degree,Part-time,75389.0,12.0,4,3.0,3,2.0,3,6,4,2.0,2,3,274,"Fair product overall, would love to see more automation options."
+R0382,18.0,Prefer not to say,Student,Unemployed,14904.0,1.0,5,5.0,5,4.0,4,9,5,5.0,5,5,286,Really liked the quick responsiveness and customer support.
+R0383,51.0,Female,Associate Degree,Self-employed,36181.0,13.0,3,4.0,4,5.0,5,7,4,3.0,4,5,321,"Fair product overall, would love to see more automation options."
+R0384,19.0,Male,Bachelor's,Student,6829.0,1.0,5,4.0,3,5.0,3,7,5,3.0,3,5,303,Very satisfied with the ease of use and clean user interface.
+R0385,52.0,Female,Doctorate,Part-time,100245.0,27.0,3,3.0,3,2.0,3,5,4,4.0,2,2,298,Very satisfied with the ease of use and clean user interface.
+R0386,58.0,Prefer not to say,Master's,Part-time,99544.0,24.0,1,2.0,3,3.0,3,3,2,1.0,1,2,320,
+R0387,18.0,Non-Binary,High School,Part-time,5641.0,0.0,3,4.0,3,4.0,4,6,2,2.0,3,4,477,"Average experience, meets basic expectations for survey needs."
+R0388,21.0,Female,Bachelor's,Part-time,14970.0,0.0,3,5.0,4,5.0,5,7,3,3.0,5,4,248,"Average experience, meets basic expectations for survey needs."
+R0389,45.0,Male,Bachelor's,Self-employed,135993.0,23.0,4,5.0,4,3.0,5,8,3,5.0,4,4,423,The platform experience is very smooth and intuitive.
+R0390,40.0,Non-Binary,Master's,Full-time,89868.0,12.0,5,4.0,4,5.0,5,9,5,4.0,5,4,391,Very satisfied with the ease of use and clean user interface.
+R0391,42.0,Non-Binary,Associate Degree,Part-time,82029.0,6.0,5,3.0,5,5.0,5,7,3,4.0,5,5,346,"Great features overall, highly recommend for team workflows."
+R0392,33.0,Prefer not to say,Master's,Part-time,56150.0,13.0,4,3.0,5,5.0,5,7,3,4.0,3,5,323,
+R0393,18.0,Non-Binary,Bachelor's,Part-time,12121.0,2.0,5,5.0,5,5.0,4,9,4,4.0,4,4,334,Frequent minor glitches and difficult navigation on mobile.
+R0394,44.0,Non-Binary,Master's,Part-time,59563.0,9.0,5,3.0,4,3.0,5,8,3,5.0,5,4,225,"Good tool, though has room for occasional UX improvements."
+R0395,38.0,Male,Associate Degree,Self-employed,112862.0,17.0,3,3.0,3,3.0,4,7,4,4.0,3,5,386,"Solid interface, helps our organization save considerable time."
+R0396,27.0,Male,Bachelor's,Full-time,35329.0,7.0,4,3.0,4,3.0,3,5,3,3.0,2,4,331,"Average experience, meets basic expectations for survey needs."
+R0397,32.0,Non-Binary,Associate Degree,Part-time,50770.0,12.0,5,5.0,5,5.0,5,9,5,4.0,5,5,373,The platform experience is very smooth and intuitive.
+R0398,54.0,Male,Associate Degree,Part-time,80557.0,3.0,5,5.0,5,4.0,4,10,5,5.0,5,5,349,"Average experience, meets basic expectations for survey needs."
+R0399,23.0,Non-Binary,Bachelor's,Part-time,109935.0,3.0,4,5.0,4,3.0,5,7,3,5.0,5,5,335,
+R0400,27.0,Prefer not to say,Doctorate,Self-employed,76592.0,2.0,4,5.0,5,3.0,4,7,4,4.0,5,5,368,"Great features overall, highly recommend for team workflows."
+R0401,35.0,Female,Bachelor's,Full-time,105153.0,15.0,5,5.0,4,5.0,5,10,5,5.0,5,4,363,"Average experience, meets basic expectations for survey needs."
+R0402,30.0,Female,Master's,Self-employed,85029.0,10.0,4,2.0,2,2.0,2,5,3,3.0,3,4,369,"Fair product overall, would love to see more automation options."
+R0403,19.0,Non-Binary,Student,Student,15275.0,0.0,3,3.0,5,4.0,3,8,4,4.0,5,3,265,"Fair product overall, would love to see more automation options."
+R0404,26.0,Male,Master's,Part-time,57039.0,6.0,5,5.0,5,4.0,5,9,4,5.0,5,5,393,"Solid interface, helps our organization save considerable time."
+R0405,30.0,Female,Master's,Full-time,106193.0,3.0,2,1.0,1,1.0,3,4,2,1.0,1,1,299,"Great features overall, highly recommend for team workflows."
+R0406,37.0,Male,Doctorate,Part-time,54116.0,17.0,3,3.0,3,3.0,1,4,3,3.0,2,1,468,
+R0407,20.0,Non-Binary,Bachelor's,Part-time,23421.0,3.0,2,3.0,4,2.0,3,6,2,2.0,4,3,358,"Average experience, meets basic expectations for survey needs."
+R0408,30.0,Male,Master's,Part-time,86338.0,3.0,4,4.0,4,4.0,2,6,4,4.0,4,4,413,
+R0409,51.0,Non-Binary,Doctorate,Part-time,36576.0,20.0,5,4.0,5,5.0,5,10,5,4.0,5,4,356,"Solid interface, helps our organization save considerable time."
+R0410,50.0,Female,Bachelor's,Full-time,32867.0,16.0,1,3.0,1,3.0,2,4,1,2.0,2,3,358,"Solid interface, helps our organization save considerable time."
+R0411,33.0,Female,Master's,Part-time,85363.0,11.0,3,4.0,4,5.0,5,8,3,3.0,5,4,293,Pricing is somewhat high for the current feature set provided.
+R0412,18.0,Female,High School,Student,22939.0,2.0,3,4.0,3,3.0,2,5,3,2.0,4,3,225,"Decent functionality, learning curve is moderate."
+R0413,40.0,Non-Binary,Associate Degree,Self-employed,115709.0,20.0,4,3.0,4,4.0,4,6,4,4.0,2,2,317,"Good tool, though has room for occasional UX improvements."
+R0414,31.0,Non-Binary,Bachelor's,Full-time,60457.0,10.0,2,3.0,3,4.0,4,5,4,4.0,3,2,279,Very satisfied with the ease of use and clean user interface.
+R0415,26.0,Non-Binary,Bachelor's,Self-employed,44401.0,6.0,3,2.0,3,3.0,3,5,4,3.0,2,2,342,The platform experience is very smooth and intuitive.
+R0416,25.0,Male,Bachelor's,Self-employed,80844.0,5.0,3,4.0,2,2.0,3,6,4,4.0,3,3,246,
+R0417,37.0,Female,Master's,Full-time,95838.0,17.0,3,3.0,4,4.0,2,5,3,2.0,4,4,220,"Good tool, though has room for occasional UX improvements."
+R0418,38.0,Prefer not to say,Bachelor's,Full-time,105691.0,18.0,4,4.0,3,2.0,4,6,4,2.0,3,2,267,
+R0419,52.0,Non-Binary,Doctorate,Self-employed,85475.0,23.0,3,2.0,2,3.0,2,5,4,4.0,4,2,297,
+R0420,33.0,Non-Binary,Doctorate,Self-employed,88958.0,6.0,2,3.0,1,1.0,1,4,3,2.0,3,2,344,
+R0421,39.0,Female,Associate Degree,Part-time,51983.0,3.0,3,2.0,2,3.0,3,5,4,4.0,4,4,350,Pricing is somewhat high for the current feature set provided.
+R0422,18.0,Prefer not to say,Student,Part-time,7416.0,2.0,3,5.0,5,5.0,3,8,5,3.0,3,5,435,"Fair product overall, would love to see more automation options."
+R0423,30.0,Non-Binary,Associate Degree,Self-employed,107850.0,9.0,3,5.0,4,4.0,4,7,5,5.0,4,4,267,The platform experience is very smooth and intuitive.
+R0424,28.0,Female,Associate Degree,Full-time,39821.0,8.0,5,4.0,5,5.0,5,9,5,4.0,5,5,344,"Good tool, though has room for occasional UX improvements."
+R0425,42.0,Female,Doctorate,Part-time,76879.0,16.0,5,5.0,4,5.0,4,9,5,5.0,4,5,413,
+R0426,25.0,Prefer not to say,Associate Degree,Part-time,80633.0,5.0,5,5.0,3,3.0,5,7,5,5.0,5,4,308,
+R0427,37.0,Prefer not to say,Doctorate,Part-time,87593.0,5.0,3,2.0,3,3.0,2,5,4,4.0,3,3,374,Support response time could definitely be faster.
+R0428,22.0,Female,High School,Student,14003.0,1.0,5,4.0,4,5.0,4,10,5,5.0,5,5,286,"Solid interface, helps our organization save considerable time."
+R0429,18.0,Male,Student,Part-time,14924.0,2.0,5,5.0,5,5.0,5,9,5,4.0,5,5,370,"Great features overall, highly recommend for team workflows."
+R0430,57.0,Non-Binary,Bachelor's,Self-employed,46713.0,30.0,4,4.0,5,5.0,5,9,5,4.0,4,5,390,"Average experience, meets basic expectations for survey needs."
+R0431,34.0,Non-Binary,Associate Degree,Self-employed,81282.0,14.0,5,4.0,5,4.0,5,9,4,5.0,5,5,339,"Great features overall, highly recommend for team workflows."
+R0432,29.0,Non-Binary,Master's,Full-time,86599.0,2.0,4,2.0,2,4.0,3,6,2,2.0,2,4,313,"Fair product overall, would love to see more automation options."
+R0433,46.0,Prefer not to say,Master's,Self-employed,89211.0,18.0,5,5.0,5,5.0,4,9,5,5.0,4,5,375,Pricing is somewhat high for the current feature set provided.
+R0434,28.0,Male,Doctorate,Self-employed,69091.0,8.0,5,4.0,4,5.0,5,10,4,5.0,5,5,268,
+R0435,30.0,Non-Binary,Associate Degree,Part-time,49085.0,4.0,5,4.0,4,5.0,5,9,5,5.0,5,5,418,The platform experience is very smooth and intuitive.
+R0436,34.0,Non-Binary,Bachelor's,Self-employed,79262.0,14.0,5,5.0,5,5.0,5,10,5,5.0,4,4,326,Frequent minor glitches and difficult navigation on mobile.
+R0437,36.0,Non-Binary,Doctorate,Full-time,136621.0,16.0,5,4.0,5,4.0,5,10,5,5.0,4,5,321,"Great features overall, highly recommend for team workflows."
+R0438,26.0,Female,Doctorate,Self-employed,88242.0,6.0,5,5.0,5,4.0,5,9,5,4.0,5,5,188,
+R0439,34.0,Prefer not to say,Doctorate,Full-time,65707.0,10.0,4,2.0,3,2.0,4,5,3,2.0,2,4,280,"Great features overall, highly recommend for team workflows."
+R0440,39.0,Prefer not to say,Associate Degree,Self-employed,76349.0,9.0,2,3.0,3,1.0,1,4,1,3.0,2,1,231,
+R0441,26.0,Prefer not to say,Associate Degree,Self-employed,20000.0,6.0,5,5.0,4,5.0,5,10,5,5.0,4,5,357,The platform experience is very smooth and intuitive.
+R0442,37.0,Non-Binary,Associate Degree,Self-employed,55167.0,17.0,5,5.0,3,3.0,5,8,4,5.0,5,4,372,Very satisfied with the ease of use and clean user interface.
+R0443,19.0,Female,Bachelor's,Unemployed,21255.0,3.0,5,5.0,4,5.0,5,9,5,5.0,5,5,327,"Good tool, though has room for occasional UX improvements."
+R0444,50.0,Female,Bachelor's,Full-time,78716.0,2.0,4,5.0,4,5.0,5,10,4,5.0,5,5,319,
+R0445,27.0,Female,Bachelor's,Full-time,67438.0,7.0,1,3.0,3,1.0,3,3,1,3.0,1,2,316,Support response time could definitely be faster.
+R0446,35.0,Male,Bachelor's,Part-time,79014.0,7.0,4,4.0,5,3.0,5,8,4,4.0,5,5,340,"Good tool, though has room for occasional UX improvements."
+R0447,38.0,Non-Binary,Master's,Full-time,104766.0,10.0,2,3.0,3,3.0,2,6,3,2.0,3,2,396,"Solid interface, helps our organization save considerable time."
+R0448,18.0,Prefer not to say,High School,Unemployed,18176.0,3.0,2,4.0,3,2.0,4,5,3,4.0,3,2,277,
+R0449,31.0,Female,Doctorate,Self-employed,71787.0,2.0,4,5.0,5,4.0,4,10,5,4.0,5,5,399,Frequent minor glitches and difficult navigation on mobile.
+R0450,28.0,Female,Associate Degree,Self-employed,45723.0,8.0,5,4.0,5,4.0,4,10,5,5.0,4,5,412,"Good tool, though has room for occasional UX improvements."
+R0451,30.0,Non-Binary,Doctorate,Self-employed,96966.0,3.0,3,1.0,2,3.0,2,3,2,2.0,3,1,385,
+R0452,33.0,Female,Associate Degree,Part-time,70642.0,8.0,5,4.0,3,5.0,5,8,4,3.0,5,4,316,"Great features overall, highly recommend for team workflows."
+R0453,33.0,Female,Master's,Full-time,96577.0,13.0,4,5.0,5,4.0,5,10,5,5.0,5,4,292,
+R0454,35.0,Female,Doctorate,Part-time,47034.0,3.0,4,4.0,5,5.0,5,10,5,5.0,4,5,280,Really liked the quick responsiveness and customer support.
+R0455,33.0,Female,Master's,Self-employed,25996.0,13.0,3,4.0,2,2.0,4,5,2,2.0,4,2,463,Really liked the quick responsiveness and customer support.
+R0456,20.0,Prefer not to say,Student,Student,13116.0,0.0,2,2.0,3,4.0,4,5,2,2.0,3,3,337,Pricing is somewhat high for the current feature set provided.
+R0457,32.0,Prefer not to say,Doctorate,Full-time,117792.0,12.0,5,4.0,5,4.0,4,9,5,4.0,4,5,257,
+R0458,18.0,Prefer not to say,High School,Unemployed,16486.0,2.0,4,5.0,4,5.0,4,9,4,5.0,5,5,357,The platform experience is very smooth and intuitive.
+R0459,36.0,Prefer not to say,Bachelor's,Full-time,103558.0,2.0,3,5.0,5,5.0,4,8,5,4.0,5,3,272,
+R0460,18.0,Non-Binary,Student,Part-time,26021.0,3.0,3,5.0,5,3.0,5,7,5,4.0,5,3,315,Very satisfied with the ease of use and clean user interface.
+R0461,57.0,Non-Binary,Associate Degree,Full-time,59857.0,19.0,3,3.0,5,3.0,5,8,5,5.0,3,4,384,Support response time could definitely be faster.
+R0462,37.0,Male,Doctorate,Full-time,107543.0,8.0,2,4.0,3,3.0,2,5,4,2.0,2,4,433,"Solid interface, helps our organization save considerable time."
+R0463,34.0,Prefer not to say,Doctorate,Self-employed,56164.0,14.0,3,2.0,2,4.0,2,5,2,2.0,3,4,367,
+R0464,26.0,Male,Associate Degree,Part-time,125334.0,6.0,4,3.0,5,5.0,4,7,3,4.0,3,3,348,
+R0465,29.0,Prefer not to say,Master's,Self-employed,79617.0,9.0,3,4.0,5,4.0,3,8,3,3.0,5,4,259,
+R0466,23.0,Non-Binary,Master's,Self-employed,105010.0,3.0,5,4.0,4,3.0,4,7,3,5.0,5,3,300,
+R0467,22.0,Female,Bachelor's,Part-time,9352.0,3.0,4,3.0,4,5.0,3,7,5,5.0,3,3,372,"Decent functionality, learning curve is moderate."
+R0468,37.0,Prefer not to say,Master's,Part-time,57303.0,17.0,3,3.0,2,4.0,3,5,2,3.0,3,4,293,
+R0469,43.0,Male,Bachelor's,Self-employed,90178.0,3.0,3,4.0,4,2.0,3,6,3,4.0,2,3,418,Really liked the quick responsiveness and customer support.
+R0470,20.0,Female,Student,Unemployed,8034.0,3.0,3,4.0,4,3.0,5,7,3,4.0,5,4,309,
+R0471,48.0,Prefer not to say,Bachelor's,Self-employed,88905.0,16.0,2,4.0,3,2.0,3,6,4,4.0,2,4,367,
+R0472,57.0,Non-Binary,Bachelor's,Self-employed,58912.0,15.0,3,4.0,4,4.0,4,5,4,2.0,4,3,395,The platform experience is very smooth and intuitive.
+R0473,34.0,Non-Binary,Bachelor's,Full-time,81714.0,14.0,4,5.0,3,4.0,4,7,5,5.0,5,3,431,"Solid interface, helps our organization save considerable time."
+R0474,39.0,Male,Doctorate,Full-time,88457.0,19.0,4,3.0,4,4.0,4,5,4,2.0,3,3,404,"Decent functionality, learning curve is moderate."
+R0475,29.0,Prefer not to say,Doctorate,Full-time,54019.0,4.0,4,4.0,4,5.0,5,7,4,5.0,5,5,277,Very satisfied with the ease of use and clean user interface.
+R0476,18.0,Prefer not to say,Student,Part-time,15985.0,0.0,4,3.0,3,4.0,3,8,3,3.0,3,4,374,
+R0477,35.0,Male,Associate Degree,Full-time,62904.0,15.0,5,5.0,3,4.0,4,7,4,4.0,4,4,320,The platform experience is very smooth and intuitive.
+R0478,36.0,Non-Binary,Master's,Full-time,70885.0,2.0,2,4.0,4,3.0,3,6,4,4.0,3,3,259,Pricing is somewhat high for the current feature set provided.
+R0479,44.0,Prefer not to say,Associate Degree,Self-employed,82603.0,20.0,4,3.0,4,3.0,4,8,4,3.0,3,4,355,
+R0480,43.0,Male,Master's,Part-time,54658.0,19.0,3,3.0,5,5.0,5,7,3,3.0,3,3,412,Frequent minor glitches and difficult navigation on mobile.
+R0481,32.0,Male,Associate Degree,Self-employed,97214.0,12.0,3,5.0,5,3.0,5,8,4,3.0,4,4,384,"Great features overall, highly recommend for team workflows."
+R0482,22.0,Non-Binary,High School,Student,18625.0,3.0,4,5.0,5,4.0,4,10,5,5.0,5,5,370,Frequent minor glitches and difficult navigation on mobile.
+R0483,38.0,Male,Associate Degree,Self-employed,58716.0,18.0,4,3.0,2,2.0,4,5,3,2.0,3,4,308,"Fair product overall, would love to see more automation options."
+R0484,40.0,Non-Binary,Bachelor's,Self-employed,105957.0,3.0,5,4.0,5,5.0,4,10,4,4.0,4,5,341,Support response time could definitely be faster.
+R0485,37.0,Female,Associate Degree,Full-time,117555.0,17.0,5,5.0,5,3.0,5,8,4,3.0,5,4,354,"Good tool, though has room for occasional UX improvements."
+R0486,62.0,Female,Doctorate,Self-employed,89137.0,13.0,4,5.0,3,3.0,5,8,5,4.0,4,4,234,
+R0487,42.0,Prefer not to say,Associate Degree,Full-time,84528.0,22.0,5,4.0,4,4.0,5,10,5,5.0,4,5,417,Really liked the quick responsiveness and customer support.
+R0488,41.0,Female,Associate Degree,Part-time,71538.0,10.0,4,5.0,5,5.0,5,9,4,4.0,5,5,266,The platform experience is very smooth and intuitive.
+R0489,31.0,Non-Binary,Doctorate,Self-employed,53736.0,11.0,2,1.0,1,1.0,1,4,2,3.0,3,2,305,
+R0490,40.0,Non-Binary,Associate Degree,Full-time,116747.0,17.0,3,1.0,1,1.0,2,4,1,3.0,3,2,363,Frequent minor glitches and difficult navigation on mobile.
+R0491,20.0,Prefer not to say,Bachelor's,Unemployed,13884.0,3.0,1,2.0,3,3.0,3,3,2,1.0,3,1,366,
+R0492,37.0,Prefer not to say,Master's,Self-employed,111370.0,7.0,3,3.0,3,4.0,3,5,3,3.0,4,4,253,"Decent functionality, learning curve is moderate."
+R0493,21.0,Male,Student,Student,8722.0,0.0,4,5.0,5,5.0,5,10,5,5.0,5,5,383,"Decent functionality, learning curve is moderate."
+R0494,29.0,Non-Binary,Master's,Full-time,118174.0,6.0,5,5.0,5,5.0,5,9,4,4.0,4,5,316,
+R0495,36.0,Male,Bachelor's,Self-employed,98314.0,16.0,2,2.0,2,3.0,3,6,4,3.0,2,3,254,Frequent minor glitches and difficult navigation on mobile.
+R0496,18.0,Non-Binary,High School,Unemployed,22390.0,2.0,4,2.0,2,2.0,4,5,4,2.0,3,2,409,
+R0497,27.0,Female,Associate Degree,Part-time,79527.0,7.0,2,2.0,2,3.0,3,5,2,2.0,2,4,289,The platform experience is very smooth and intuitive.
+R0498,58.0,Prefer not to say,Bachelor's,Self-employed,67599.0,3.0,3,4.0,2,2.0,2,5,4,2.0,2,4,347,Really liked the quick responsiveness and customer support.
+R0499,26.0,Male,Doctorate,Part-time,121532.0,6.0,3,5.0,5,5.0,3,7,3,5.0,3,5,453,
+R0500,51.0,Male,Doctorate,Full-time,98911.0,30.0,4,2.0,4,2.0,2,6,3,4.0,4,2,302,Really liked the quick responsiveness and customer support.
+R0501,43.0,Male,Doctorate,Self-employed,74823.0,15.0,5,3.0,4,3.0,4,7,4,3.0,5,3,418,"Good tool, though has room for occasional UX improvements."
+R0502,46.0,Non-Binary,Bachelor's,Full-time,58768.0,12.0,4,5.0,5,5.0,5,10,5,5.0,4,5,396,"Average experience, meets basic expectations for survey needs."
+R0503,41.0,Male,Bachelor's,Self-employed,20000.0,21.0,3,3.0,5,4.0,5,7,4,4.0,5,5,388,Really liked the quick responsiveness and customer support.
+R0504,29.0,Male,Associate Degree,Self-employed,52848.0,9.0,4,5.0,4,4.0,5,9,5,4.0,5,5,289,
+R0505,32.0,Prefer not to say,Associate Degree,Self-employed,87001.0,12.0,3,3.0,2,3.0,2,4,2,3.0,3,2,258,"Decent functionality, learning curve is moderate."
+R0506,36.0,Non-Binary,Master's,Self-employed,89418.0,5.0,3,3.0,3,2.0,4,5,2,2.0,4,2,451,"Fair product overall, would love to see more automation options."
+R0507,22.0,Female,High School,Part-time,24641.0,2.0,4,5.0,5,3.0,3,8,4,3.0,4,5,326,"Decent functionality, learning curve is moderate."
+R0508,23.0,Non-Binary,Doctorate,Part-time,65694.0,3.0,2,3.0,2,3.0,3,6,3,3.0,3,2,405,
+R0509,54.0,Non-Binary,Master's,Self-employed,113581.0,15.0,4,5.0,4,4.0,3,8,5,5.0,5,5,310,"Fair product overall, would love to see more automation options."
+R0510,21.0,Male,Student,Student,13362.0,3.0,4,5.0,4,5.0,5,8,4,4.0,3,3,308,"Great features overall, highly recommend for team workflows."
+R0511,42.0,Non-Binary,Doctorate,Part-time,27600.0,20.0,4,3.0,3,2.0,3,6,3,3.0,3,2,350,"Solid interface, helps our organization save considerable time."
+R0512,45.0,Male,Doctorate,Part-time,70126.0,4.0,1,2.0,1,2.0,1,3,3,2.0,1,2,317,"Average experience, meets basic expectations for survey needs."
+R0513,38.0,Prefer not to say,Doctorate,Full-time,70197.0,18.0,5,4.0,5,5.0,5,10,5,5.0,4,5,423,
+R0514,21.0,Male,Bachelor's,Part-time,7015.0,2.0,5,4.0,4,4.0,3,8,5,3.0,5,3,336,
+R0515,33.0,Female,Doctorate,Part-time,119306.0,13.0,2,4.0,4,2.0,4,5,4,3.0,3,2,439,"Decent functionality, learning curve is moderate."
+R0516,28.0,Prefer not to say,Associate Degree,Full-time,59944.0,8.0,2,4.0,3,4.0,3,6,4,4.0,3,2,368,Very satisfied with the ease of use and clean user interface.
+R0517,23.0,Prefer not to say,Master's,Full-time,82544.0,3.0,3,1.0,3,2.0,1,4,2,3.0,3,3,385,"Average experience, meets basic expectations for survey needs."
+R0518,47.0,Female,Master's,Self-employed,72496.0,16.0,3,3.0,5,5.0,4,8,4,4.0,3,5,327,
+R0519,24.0,Prefer not to say,Doctorate,Self-employed,54327.0,4.0,4,5.0,5,3.0,4,7,3,3.0,3,3,326,
+R0520,38.0,Non-Binary,Associate Degree,Self-employed,97839.0,18.0,5,5.0,4,4.0,4,10,4,4.0,5,5,291,"Great features overall, highly recommend for team workflows."
+R0521,50.0,Female,Associate Degree,Full-time,68221.0,3.0,2,3.0,4,3.0,2,6,3,4.0,4,2,338,Pricing is somewhat high for the current feature set provided.
+R0522,25.0,Male,Master's,Full-time,20000.0,5.0,3,1.0,3,3.0,3,4,2,1.0,1,3,393,
+R0523,42.0,Non-Binary,Doctorate,Part-time,67966.0,22.0,5,5.0,4,5.0,4,9,4,4.0,4,5,344,Very satisfied with the ease of use and clean user interface.
+R0524,39.0,Female,Associate Degree,Part-time,35936.0,13.0,1,2.0,3,2.0,2,3,2,1.0,2,2,308,Very satisfied with the ease of use and clean user interface.
+R0525,42.0,Female,Bachelor's,Part-time,43642.0,22.0,2,4.0,4,2.0,3,6,3,4.0,4,3,357,Support response time could definitely be faster.
+R0526,19.0,Female,Student,Student,16598.0,3.0,4,5.0,5,5.0,4,9,5,4.0,4,5,344,Support response time could definitely be faster.
+R0527,37.0,Prefer not to say,Bachelor's,Self-employed,54789.0,17.0,3,3.0,4,3.0,3,6,2,2.0,4,3,321,"Good tool, though has room for occasional UX improvements."
+R0528,29.0,Prefer not to say,Doctorate,Self-employed,61454.0,9.0,2,4.0,4,2.0,4,6,4,2.0,2,3,377,
+R0529,29.0,Non-Binary,Doctorate,Part-time,100437.0,4.0,2,2.0,4,4.0,4,5,4,4.0,3,3,499,Pricing is somewhat high for the current feature set provided.
+R0530,30.0,Male,Doctorate,Full-time,78807.0,10.0,5,5.0,4,4.0,5,10,4,5.0,5,5,362,
+R0531,53.0,Female,Master's,Full-time,72933.0,16.0,4,5.0,3,3.0,4,8,5,4.0,3,3,290,"Great features overall, highly recommend for team workflows."
+R0532,20.0,Female,High School,Unemployed,28642.0,3.0,3,4.0,3,2.0,2,5,2,3.0,3,4,336,"Great features overall, highly recommend for team workflows."
+R0533,38.0,Prefer not to say,Master's,Part-time,97598.0,8.0,3,4.0,4,2.0,3,5,3,2.0,2,3,198,"Solid interface, helps our organization save considerable time."
+R0534,22.0,Prefer not to say,High School,Part-time,21274.0,3.0,2,3.0,2,3.0,4,6,4,2.0,4,3,297,Pricing is somewhat high for the current feature set provided.
+R0535,34.0,Non-Binary,Bachelor's,Full-time,109930.0,14.0,2,3.0,2,3.0,3,5,2,3.0,4,4,343,"Average experience, meets basic expectations for survey needs."
+R0536,26.0,Non-Binary,Master's,Part-time,73527.0,3.0,4,5.0,4,5.0,5,10,5,4.0,4,5,302,"Average experience, meets basic expectations for survey needs."
+R0537,40.0,Male,Doctorate,Full-time,57274.0,12.0,2,3.0,3,4.0,3,6,3,3.0,4,3,309,"Average experience, meets basic expectations for survey needs."
+R0538,46.0,Male,Doctorate,Part-time,55790.0,17.0,2,4.0,4,4.0,3,5,2,2.0,2,2,253,
+R0539,35.0,Prefer not to say,Doctorate,Full-time,65988.0,15.0,5,4.0,5,4.0,5,10,5,5.0,5,5,370,Pricing is somewhat high for the current feature set provided.
+R0540,37.0,Male,Bachelor's,Self-employed,74202.0,4.0,4,3.0,3,5.0,5,8,5,5.0,5,3,336,The platform experience is very smooth and intuitive.
+R0541,25.0,Male,Associate Degree,Full-time,77083.0,5.0,3,4.0,2,3.0,2,6,4,4.0,2,3,392,Really liked the quick responsiveness and customer support.
+R0542,23.0,Non-Binary,Master's,Full-time,74865.0,3.0,5,5.0,5,5.0,5,10,5,5.0,4,5,402,Support response time could definitely be faster.
+R0543,39.0,Prefer not to say,Doctorate,Part-time,107736.0,19.0,4,2.0,2,2.0,4,6,3,2.0,4,2,305,Frequent minor glitches and difficult navigation on mobile.
+R0544,18.0,Prefer not to say,High School,Part-time,24821.0,2.0,3,4.0,3,3.0,3,7,4,4.0,4,5,352,Support response time could definitely be faster.
+R0545,54.0,Male,Bachelor's,Self-employed,102001.0,17.0,3,4.0,3,4.0,4,5,3,4.0,2,3,313,"Fair product overall, would love to see more automation options."
+R0546,48.0,Prefer not to say,Associate Degree,Self-employed,76696.0,10.0,5,5.0,4,5.0,5,9,5,5.0,5,4,391,
+R0547,39.0,Non-Binary,Associate Degree,Part-time,53841.0,9.0,3,3.0,1,2.0,3,3,2,2.0,2,1,301,"Fair product overall, would love to see more automation options."
+R0548,45.0,Non-Binary,Master's,Full-time,66630.0,23.0,3,5.0,4,4.0,5,7,5,3.0,3,5,315,
+R0549,23.0,Prefer not to say,Associate Degree,Full-time,85589.0,3.0,3,3.0,2,2.0,2,3,3,1.0,1,3,463,"Great features overall, highly recommend for team workflows."
+R0550,22.0,Male,Bachelor's,Student,7086.0,0.0,5,5.0,5,5.0,5,10,5,5.0,5,5,351,"Great features overall, highly recommend for team workflows."
+R0551,36.0,Male,Master's,Full-time,88032.0,16.0,5,5.0,4,5.0,5,9,4,5.0,4,4,340,
+R0552,36.0,Prefer not to say,Associate Degree,Part-time,73874.0,14.0,4,4.0,4,4.0,3,6,4,4.0,3,4,408,Pricing is somewhat high for the current feature set provided.
+R0553,49.0,Prefer not to say,Doctorate,Full-time,45274.0,6.0,3,3.0,3,3.0,5,7,3,3.0,4,5,324,
+R0554,34.0,Male,Associate Degree,Part-time,68327.0,14.0,4,2.0,2,3.0,3,5,3,3.0,2,2,447,
+R0555,36.0,Male,Associate Degree,Self-employed,54865.0,16.0,3,4.0,2,2.0,3,6,2,3.0,2,2,375,Pricing is somewhat high for the current feature set provided.
+R0556,36.0,Prefer not to say,Associate Degree,Self-employed,82604.0,16.0,5,5.0,5,5.0,4,10,5,5.0,5,5,448,Support response time could definitely be faster.
+R0557,37.0,Prefer not to say,Master's,Part-time,67408.0,3.0,4,5.0,5,5.0,5,9,5,5.0,5,5,222,
+R0558,32.0,Non-Binary,Associate Degree,Part-time,107649.0,12.0,2,3.0,4,2.0,3,6,3,2.0,4,2,334,Support response time could definitely be faster.
+R0559,18.0,Non-Binary,Student,Unemployed,25706.0,3.0,4,5.0,5,4.0,4,8,4,3.0,5,3,280,
+R0560,28.0,Female,Associate Degree,Full-time,96015.0,7.0,3,5.0,4,3.0,4,8,4,3.0,3,5,372,
+R0561,31.0,Female,Doctorate,Self-employed,65829.0,11.0,1,1.0,3,1.0,1,4,2,1.0,3,1,316,
+R0562,23.0,Male,Associate Degree,Self-employed,115384.0,3.0,3,2.0,4,3.0,2,5,4,2.0,3,3,320,Really liked the quick responsiveness and customer support.
+R0563,47.0,Female,Bachelor's,Part-time,113032.0,3.0,4,4.0,5,4.0,4,10,4,5.0,5,5,399,"Decent functionality, learning curve is moderate."
+R0564,29.0,Prefer not to say,Bachelor's,Full-time,85093.0,9.0,4,3.0,3,3.0,4,8,3,3.0,4,4,338,
+R0565,24.0,Male,Bachelor's,Self-employed,83108.0,4.0,2,2.0,3,3.0,1,3,3,2.0,1,1,269,"Average experience, meets basic expectations for survey needs."
+R0566,47.0,Prefer not to say,Associate Degree,Part-time,63384.0,27.0,2,1.0,2,1.0,1,3,1,2.0,2,2,352,"Great features overall, highly recommend for team workflows."
+R0567,37.0,Prefer not to say,Bachelor's,Self-employed,68527.0,17.0,4,4.0,2,4.0,2,6,3,3.0,4,4,375,Very satisfied with the ease of use and clean user interface.
+R0568,28.0,Non-Binary,Doctorate,Full-time,96782.0,8.0,5,5.0,3,5.0,4,8,5,3.0,5,5,259,Support response time could definitely be faster.
+R0569,35.0,Prefer not to say,Doctorate,Part-time,123473.0,14.0,2,3.0,2,2.0,4,6,3,4.0,4,4,279,"Decent functionality, learning curve is moderate."
+R0570,26.0,Non-Binary,Master's,Full-time,87847.0,6.0,5,5.0,5,5.0,4,9,4,5.0,5,5,350,
+R0571,37.0,Non-Binary,Associate Degree,Part-time,87229.0,5.0,1,2.0,2,3.0,3,4,1,1.0,3,1,378,Frequent minor glitches and difficult navigation on mobile.
+R0572,46.0,Female,Associate Degree,Self-employed,85245.0,9.0,4,4.0,4,4.0,4,5,3,3.0,3,4,325,Pricing is somewhat high for the current feature set provided.
+R0573,41.0,Male,Associate Degree,Part-time,122497.0,21.0,3,4.0,5,5.0,3,8,4,3.0,3,5,332,"Average experience, meets basic expectations for survey needs."
+R0574,23.0,Female,Bachelor's,Full-time,102677.0,3.0,4,3.0,4,3.0,4,8,5,5.0,5,4,332,Frequent minor glitches and difficult navigation on mobile.
+R0575,18.0,Prefer not to say,Student,Part-time,29420.0,3.0,2,3.0,2,1.0,1,3,2,3.0,2,1,390,"Decent functionality, learning curve is moderate."
+R0576,31.0,Female,Master's,Self-employed,51435.0,11.0,4,2.0,4,3.0,2,6,2,2.0,3,4,326,
+R0577,38.0,Male,Bachelor's,Self-employed,64119.0,11.0,4,4.0,4,3.0,3,7,5,4.0,3,4,385,"Solid interface, helps our organization save considerable time."
+R0578,36.0,Male,Associate Degree,Full-time,82924.0,5.0,5,4.0,4,5.0,5,10,5,5.0,5,5,393,Pricing is somewhat high for the current feature set provided.
+R0579,28.0,Male,Master's,Part-time,91484.0,8.0,5,5.0,5,4.0,5,10,4,5.0,5,5,316,"Solid interface, helps our organization save considerable time."
+R0580,37.0,Prefer not to say,Doctorate,Part-time,58855.0,3.0,2,3.0,2,3.0,1,3,3,1.0,3,3,285,Pricing is somewhat high for the current feature set provided.
+R0581,35.0,Non-Binary,Bachelor's,Part-time,27869.0,15.0,2,4.0,4,4.0,2,5,3,4.0,2,2,322,"Decent functionality, learning curve is moderate."
+R0582,18.0,Male,High School,Part-time,12497.0,1.0,5,5.0,4,3.0,5,8,4,5.0,3,4,386,The platform experience is very smooth and intuitive.
+R0583,44.0,Non-Binary,Associate Degree,Full-time,117765.0,15.0,4,3.0,3,3.0,2,5,2,4.0,2,3,333,
+R0584,32.0,Non-Binary,Bachelor's,Full-time,76751.0,11.0,5,4.0,4,5.0,5,9,4,5.0,4,5,409,"Good tool, though has room for occasional UX improvements."
+R0585,23.0,Male,Associate Degree,Self-employed,80959.0,3.0,4,4.0,4,4.0,5,9,5,5.0,5,5,398,Very satisfied with the ease of use and clean user interface.
+R0586,39.0,Female,Doctorate,Self-employed,79739.0,19.0,4,5.0,4,5.0,5,9,4,5.0,5,5,400,"Solid interface, helps our organization save considerable time."
+R0587,18.0,Male,Bachelor's,Unemployed,12923.0,3.0,4,5.0,5,4.0,4,10,5,4.0,4,5,380,"Decent functionality, learning curve is moderate."
+R0588,50.0,Prefer not to say,Bachelor's,Full-time,66199.0,28.0,5,5.0,5,4.0,4,9,5,5.0,5,5,393,"Average experience, meets basic expectations for survey needs."
+R0589,36.0,Non-Binary,Master's,Part-time,127630.0,16.0,5,4.0,4,5.0,5,9,5,4.0,5,5,273,
+R0590,47.0,Male,Doctorate,Self-employed,118739.0,8.0,5,5.0,5,5.0,5,10,5,5.0,5,4,279,"Good tool, though has room for occasional UX improvements."
+R0591,42.0,Non-Binary,Master's,Self-employed,50862.0,21.0,3,5.0,3,5.0,3,8,3,3.0,5,3,341,Pricing is somewhat high for the current feature set provided.
+R0592,31.0,Prefer not to say,Associate Degree,Part-time,20000.0,4.0,4,4.0,2,4.0,2,6,4,2.0,3,3,365,"Good tool, though has room for occasional UX improvements."
+R0593,35.0,Prefer not to say,Master's,Part-time,111976.0,2.0,3,3.0,2,3.0,2,5,4,2.0,3,4,376,"Good tool, though has room for occasional UX improvements."
+R0594,59.0,Male,Bachelor's,Part-time,77676.0,22.0,5,3.0,3,4.0,4,7,4,4.0,5,5,333,The platform experience is very smooth and intuitive.
+R0595,31.0,Male,Associate Degree,Full-time,64010.0,11.0,5,5.0,4,3.0,5,7,5,5.0,5,5,207,Frequent minor glitches and difficult navigation on mobile.
+R0596,31.0,Male,Bachelor's,Part-time,23303.0,6.0,1,1.0,2,3.0,1,4,1,3.0,1,3,367,Frequent minor glitches and difficult navigation on mobile.
+R0597,20.0,Non-Binary,Student,Unemployed,12017.0,3.0,3,4.0,4,4.0,2,6,3,3.0,3,2,344,"Fair product overall, would love to see more automation options."
+R0598,18.0,Prefer not to say,Bachelor's,Unemployed,5137.0,0.0,1,1.0,2,2.0,3,4,2,1.0,2,1,405,Frequent minor glitches and difficult navigation on mobile.
+R0599,27.0,Female,Master's,Part-time,87003.0,7.0,2,2.0,2,3.0,3,5,4,4.0,2,2,503,The platform experience is very smooth and intuitive.
+R0600,38.0,Non-Binary,Doctorate,Full-time,70487.0,5.0,4,5.0,4,5.0,5,9,4,5.0,5,5,293,Support response time could definitely be faster.
+R0601,31.0,Prefer not to say,Bachelor's,Full-time,52844.0,3.0,3,3.0,4,2.0,2,5,3,2.0,3,4,356,Really liked the quick responsiveness and customer support.
+R0602,35.0,Female,Bachelor's,Part-time,20944.0,3.0,4,4.0,3,5.0,4,7,5,5.0,5,3,338,"Fair product overall, would love to see more automation options."
+R0603,45.0,Prefer not to say,Bachelor's,Self-employed,65022.0,22.0,1,2.0,3,2.0,3,3,1,1.0,1,3,300,Frequent minor glitches and difficult navigation on mobile.
+R0604,18.0,Male,Student,Student,15275.0,2.0,4,4.0,5,5.0,4,7,3,3.0,3,3,228,
+R0605,36.0,Prefer not to say,Doctorate,Self-employed,87718.0,16.0,4,4.0,5,5.0,5,10,5,5.0,4,5,245,Support response time could definitely be faster.
+R0606,43.0,Male,Bachelor's,Full-time,62923.0,18.0,4,2.0,3,3.0,2,5,4,2.0,2,3,348,
+R0607,51.0,Prefer not to say,Associate Degree,Part-time,97420.0,24.0,5,5.0,4,5.0,4,8,4,3.0,3,4,323,The platform experience is very smooth and intuitive.
+R0608,24.0,Prefer not to say,Master's,Full-time,21204.0,4.0,5,3.0,4,5.0,3,7,4,5.0,4,5,296,"Average experience, meets basic expectations for survey needs."
+R0609,31.0,Male,Bachelor's,Self-employed,50320.0,2.0,3,2.0,4,2.0,2,6,3,2.0,4,4,332,"Good tool, though has room for occasional UX improvements."
+R0610,34.0,Female,Bachelor's,Full-time,69378.0,8.0,3,3.0,4,5.0,3,8,5,3.0,3,3,300,
+R0611,35.0,Non-Binary,Bachelor's,Full-time,86048.0,15.0,1,2.0,3,1.0,2,3,2,2.0,1,2,274,Support response time could definitely be faster.
+R0612,49.0,Male,Associate Degree,Part-time,72535.0,4.0,2,2.0,2,2.0,4,6,4,3.0,3,4,341,Support response time could definitely be faster.
+R0613,41.0,Male,Bachelor's,Part-time,80830.0,20.0,5,4.0,3,4.0,3,7,5,4.0,3,5,397,"Fair product overall, would love to see more automation options."
+R0614,37.0,Male,Bachelor's,Self-employed,59689.0,17.0,3,1.0,1,3.0,2,4,2,3.0,2,1,361,"Good tool, though has room for occasional UX improvements."
+R0615,21.0,Prefer not to say,Student,Part-time,5292.0,3.0,5,4.0,5,5.0,5,7,3,3.0,3,4,346,"Average experience, meets basic expectations for survey needs."
+R0616,18.0,Male,Bachelor's,Part-time,17150.0,3.0,4,5.0,5,5.0,4,9,4,5.0,5,5,301,Frequent minor glitches and difficult navigation on mobile.
+R0617,27.0,Female,Associate Degree,Part-time,77321.0,7.0,4,4.0,4,4.0,4,8,4,4.0,4,4,349,
+R0618,22.0,Prefer not to say,High School,Part-time,13579.0,0.0,3,4.0,5,5.0,5,7,4,3.0,3,3,391,
+R0619,48.0,Female,Master's,Self-employed,86774.0,8.0,2,2.0,2,3.0,3,4,1,3.0,3,1,390,Pricing is somewhat high for the current feature set provided.
+R0620,54.0,Non-Binary,Bachelor's,Self-employed,56363.0,11.0,3,3.0,3,4.0,4,5,3,4.0,4,2,283,"Solid interface, helps our organization save considerable time."
+R0621,21.0,Male,Student,Unemployed,24724.0,1.0,4,5.0,5,5.0,5,10,5,4.0,5,4,423,Pricing is somewhat high for the current feature set provided.
+R0622,31.0,Prefer not to say,Master's,Self-employed,82217.0,11.0,4,2.0,3,2.0,4,5,3,4.0,2,3,355,"Good tool, though has room for occasional UX improvements."
+R0623,32.0,Non-Binary,Master's,Self-employed,95270.0,12.0,2,3.0,3,2.0,2,3,3,1.0,1,1,387,"Good tool, though has room for occasional UX improvements."
+R0624,18.0,Prefer not to say,Bachelor's,Student,14279.0,3.0,4,3.0,2,3.0,2,6,4,3.0,4,3,435,
+R0625,42.0,Female,Master's,Full-time,50330.0,22.0,3,2.0,1,1.0,1,3,2,2.0,1,1,428,
+R0626,31.0,Female,Associate Degree,Full-time,44638.0,11.0,4,4.0,5,5.0,5,9,4,4.0,5,5,282,Really liked the quick responsiveness and customer support.
+R0627,29.0,Prefer not to say,Master's,Full-time,76239.0,9.0,4,4.0,5,5.0,4,7,5,5.0,4,5,330,
+R0628,18.0,Prefer not to say,Bachelor's,Student,6792.0,0.0,4,3.0,4,5.0,3,8,5,4.0,4,4,412,Pricing is somewhat high for the current feature set provided.
+R0629,18.0,Female,Bachelor's,Unemployed,21928.0,3.0,5,5.0,4,4.0,5,7,4,3.0,3,5,291,"Fair product overall, would love to see more automation options."
+R0630,18.0,Prefer not to say,Student,Student,10447.0,0.0,5,4.0,4,4.0,5,10,5,4.0,5,5,416,"Solid interface, helps our organization save considerable time."
+R0631,33.0,Prefer not to say,Associate Degree,Part-time,82004.0,5.0,3,3.0,5,4.0,4,8,3,4.0,3,5,291,
+R0632,38.0,Female,Bachelor's,Part-time,63154.0,18.0,3,2.0,2,2.0,3,4,1,2.0,1,1,339,
+R0633,40.0,Male,Doctorate,Part-time,75160.0,20.0,5,5.0,4,4.0,5,9,5,5.0,4,5,313,"Great features overall, highly recommend for team workflows."
+R0634,32.0,Male,Bachelor's,Part-time,72790.0,5.0,4,3.0,5,5.0,4,7,3,5.0,3,5,317,
+R0635,31.0,Prefer not to say,Doctorate,Full-time,114966.0,8.0,1,3.0,3,1.0,2,3,3,3.0,3,3,373,Really liked the quick responsiveness and customer support.
+R0636,30.0,Prefer not to say,Doctorate,Self-employed,92423.0,3.0,4,4.0,5,4.0,4,10,4,4.0,4,4,319,The platform experience is very smooth and intuitive.
+R0637,46.0,Non-Binary,Master's,Part-time,84241.0,23.0,2,2.0,4,2.0,4,5,2,3.0,4,2,333,"Good tool, though has room for occasional UX improvements."
+R0638,38.0,Male,Master's,Part-time,35728.0,14.0,4,4.0,4,4.0,5,10,4,4.0,5,5,272,"Average experience, meets basic expectations for survey needs."
+R0639,20.0,Male,Bachelor's,Student,18842.0,0.0,2,3.0,3,2.0,1,3,1,2.0,2,3,348,Really liked the quick responsiveness and customer support.
+R0640,51.0,Male,Doctorate,Full-time,81261.0,21.0,5,5.0,4,5.0,5,7,4,3.0,5,5,326,Support response time could definitely be faster.
+R0641,47.0,Prefer not to say,Bachelor's,Self-employed,48414.0,2.0,5,5.0,5,5.0,5,9,5,5.0,5,4,287,
+R0642,20.0,Female,Bachelor's,Student,29160.0,3.0,2,4.0,2,2.0,2,6,3,3.0,2,2,288,Support response time could definitely be faster.
+R0643,18.0,Female,High School,Unemployed,19511.0,3.0,2,1.0,2,2.0,3,3,3,2.0,3,2,384,"Solid interface, helps our organization save considerable time."
+R0644,32.0,Non-Binary,Doctorate,Full-time,47295.0,8.0,4,5.0,4,5.0,5,9,5,5.0,5,5,327,
+R0645,59.0,Female,Bachelor's,Self-employed,82296.0,4.0,3,5.0,3,3.0,3,7,3,5.0,5,3,393,
+R0646,55.0,Female,Associate Degree,Part-time,103183.0,16.0,3,5.0,3,3.0,4,7,5,3.0,4,4,313,Support response time could definitely be faster.
+R0647,19.0,Male,Bachelor's,Part-time,5986.0,0.0,4,4.0,3,4.0,4,8,5,5.0,5,4,498,"Fair product overall, would love to see more automation options."
+R0648,18.0,Female,Bachelor's,Part-time,10693.0,0.0,3,4.0,4,2.0,4,5,3,3.0,3,3,355,"Average experience, meets basic expectations for survey needs."
+R0649,53.0,Prefer not to say,Bachelor's,Self-employed,65955.0,6.0,2,1.0,1,1.0,1,3,3,3.0,3,2,356,"Average experience, meets basic expectations for survey needs."
+R0650,26.0,Prefer not to say,Doctorate,Self-employed,96829.0,6.0,5,5.0,3,4.0,3,7,4,5.0,3,3,332,Very satisfied with the ease of use and clean user interface.
+R0651,21.0,Non-Binary,Student,Unemployed,29524.0,3.0,3,2.0,3,1.0,3,4,2,3.0,1,1,407,"Good tool, though has room for occasional UX improvements."
+R0652,33.0,Female,Master's,Self-employed,30674.0,13.0,5,4.0,5,4.0,5,9,4,4.0,4,5,415,"Average experience, meets basic expectations for survey needs."
+R0653,24.0,Prefer not to say,Bachelor's,Part-time,58655.0,4.0,4,5.0,5,5.0,5,10,5,5.0,5,5,304,Pricing is somewhat high for the current feature set provided.
+R0654,49.0,Female,Bachelor's,Part-time,21608.0,20.0,3,2.0,3,4.0,2,6,4,3.0,2,2,528,The platform experience is very smooth and intuitive.
+R0655,45.0,Female,Bachelor's,Part-time,80580.0,15.0,5,5.0,5,5.0,5,9,4,5.0,4,5,336,
+R0656,37.0,Prefer not to say,Master's,Part-time,88028.0,5.0,5,4.0,4,4.0,4,9,4,5.0,5,5,378,Frequent minor glitches and difficult navigation on mobile.
+R0657,40.0,Female,Master's,Full-time,77239.0,11.0,3,2.0,3,2.0,3,5,4,2.0,3,3,328,Really liked the quick responsiveness and customer support.
+R0658,32.0,Female,Bachelor's,Self-employed,70127.0,12.0,4,4.0,2,2.0,2,5,3,4.0,4,3,408,"Fair product overall, would love to see more automation options."
+R0659,40.0,Non-Binary,Associate Degree,Self-employed,20000.0,13.0,2,2.0,1,2.0,3,4,2,3.0,1,2,379,Really liked the quick responsiveness and customer support.
+R0660,36.0,Female,Associate Degree,Part-time,74532.0,14.0,1,1.0,3,1.0,3,4,3,1.0,2,2,316,Support response time could definitely be faster.
+R0661,46.0,Prefer not to say,Associate Degree,Part-time,98688.0,8.0,4,3.0,2,4.0,3,5,4,3.0,4,3,293,
+R0662,38.0,Prefer not to say,Associate Degree,Part-time,50708.0,18.0,2,3.0,3,3.0,4,5,4,3.0,3,4,257,
+R0663,27.0,Male,Bachelor's,Full-time,96559.0,7.0,2,3.0,4,4.0,3,5,3,2.0,3,4,397,"Solid interface, helps our organization save considerable time."
+R0664,39.0,Male,Master's,Part-time,93127.0,19.0,2,3.0,4,2.0,2,6,3,3.0,2,4,370,
+R0665,26.0,Prefer not to say,Bachelor's,Part-time,85798.0,6.0,5,5.0,5,4.0,5,10,4,5.0,5,4,388,"Average experience, meets basic expectations for survey needs."
+R0666,42.0,Prefer not to say,Associate Degree,Full-time,104722.0,9.0,3,4.0,3,3.0,3,8,5,5.0,3,5,382,Frequent minor glitches and difficult navigation on mobile.
+R0667,37.0,Non-Binary,Master's,Self-employed,101753.0,14.0,5,4.0,5,4.0,5,9,5,5.0,5,5,338,"Great features overall, highly recommend for team workflows."
+R0668,24.0,Male,Bachelor's,Self-employed,70923.0,2.0,5,5.0,4,5.0,4,10,5,5.0,4,5,295,
+R0669,26.0,Female,Doctorate,Self-employed,71387.0,6.0,1,2.0,3,3.0,2,3,2,2.0,3,2,292,
+R0670,30.0,Non-Binary,Master's,Part-time,27659.0,8.0,4,2.0,4,4.0,2,5,3,4.0,3,3,352,Support response time could definitely be faster.
+R0671,34.0,Male,Bachelor's,Part-time,54572.0,14.0,4,5.0,4,4.0,4,8,3,5.0,5,4,379,
+R0672,44.0,Male,Associate Degree,Full-time,34811.0,6.0,5,3.0,5,4.0,4,7,5,3.0,4,5,294,"Great features overall, highly recommend for team workflows."
+R0673,25.0,Male,Master's,Part-time,51502.0,5.0,3,1.0,2,3.0,3,3,3,1.0,2,2,389,"Great features overall, highly recommend for team workflows."
+R0674,31.0,Female,Bachelor's,Self-employed,68387.0,11.0,3,3.0,5,5.0,4,8,3,5.0,5,4,219,
+R0675,40.0,Female,Master's,Self-employed,44018.0,17.0,5,5.0,3,5.0,5,8,5,5.0,5,3,343,Support response time could definitely be faster.
+R0676,37.0,Prefer not to say,Doctorate,Part-time,109016.0,17.0,5,4.0,4,4.0,4,9,5,5.0,5,5,261,
+R0677,18.0,Prefer not to say,Bachelor's,Unemployed,19646.0,0.0,4,2.0,3,3.0,4,6,3,4.0,2,2,351,Pricing is somewhat high for the current feature set provided.
+R0678,26.0,Male,Associate Degree,Part-time,79727.0,2.0,5,5.0,5,5.0,4,9,4,5.0,4,4,273,Pricing is somewhat high for the current feature set provided.
+R0679,42.0,Male,Bachelor's,Part-time,96084.0,16.0,3,2.0,2,2.0,4,5,4,2.0,2,4,373,
+R0680,36.0,Female,Bachelor's,Full-time,109242.0,16.0,4,5.0,3,4.0,5,7,3,4.0,3,5,270,Very satisfied with the ease of use and clean user interface.
+R0681,34.0,Prefer not to say,Master's,Part-time,56529.0,14.0,2,3.0,2,3.0,3,3,3,1.0,3,1,393,
+R0682,18.0,Male,High School,Part-time,8345.0,1.0,5,5.0,3,5.0,4,8,3,5.0,5,4,338,
+R0683,28.0,Non-Binary,Doctorate,Self-employed,78808.0,8.0,4,4.0,3,4.0,5,8,5,3.0,5,3,290,
+R0684,46.0,Non-Binary,Master's,Part-time,75005.0,13.0,5,5.0,5,5.0,4,10,4,5.0,5,5,339,
+R0685,30.0,Male,Bachelor's,Self-employed,78879.0,5.0,4,5.0,5,5.0,4,10,5,4.0,5,5,389,"Great features overall, highly recommend for team workflows."
+R0686,24.0,Male,Doctorate,Full-time,58547.0,4.0,4,5.0,4,4.0,4,10,5,5.0,4,5,321,Frequent minor glitches and difficult navigation on mobile.
+R0687,19.0,Non-Binary,Student,Part-time,26067.0,0.0,2,3.0,3,2.0,3,6,3,4.0,2,3,290,
+R0688,45.0,Male,Master's,Full-time,58406.0,14.0,5,5.0,4,5.0,5,10,5,4.0,5,5,330,"Fair product overall, would love to see more automation options."
+R0689,44.0,Male,Associate Degree,Self-employed,69343.0,24.0,5,5.0,5,5.0,5,9,5,5.0,4,5,385,"Good tool, though has room for occasional UX improvements."
+R0690,33.0,Female,Bachelor's,Full-time,124542.0,13.0,3,3.0,5,3.0,3,8,5,4.0,3,4,434,Pricing is somewhat high for the current feature set provided.
+R0691,19.0,Male,Bachelor's,Part-time,22596.0,0.0,4,5.0,4,5.0,4,10,5,5.0,5,5,397,
+R0692,47.0,Female,Associate Degree,Full-time,77216.0,23.0,4,2.0,2,2.0,3,5,4,3.0,2,3,351,"Great features overall, highly recommend for team workflows."
+R0693,27.0,Non-Binary,Bachelor's,Self-employed,67098.0,7.0,5,3.0,4,4.0,4,8,4,3.0,3,5,376,"Average experience, meets basic expectations for survey needs."
+R0694,47.0,Male,Doctorate,Part-time,71513.0,18.0,2,3.0,4,3.0,2,6,2,4.0,3,3,312,
+R0695,34.0,Female,Bachelor's,Self-employed,90030.0,14.0,1,2.0,2,1.0,1,4,2,1.0,1,3,253,"Great features overall, highly recommend for team workflows."
+R0696,18.0,Prefer not to say,High School,Part-time,10222.0,0.0,5,4.0,3,4.0,4,8,4,4.0,4,3,255,Very satisfied with the ease of use and clean user interface.
+R0697,18.0,Female,Bachelor's,Unemployed,6308.0,3.0,3,4.0,5,4.0,3,8,5,3.0,3,3,312,
+R0698,49.0,Male,Associate Degree,Self-employed,83168.0,25.0,3,3.0,5,3.0,4,8,3,4.0,4,5,358,Support response time could definitely be faster.
+R0699,40.0,Male,Doctorate,Self-employed,46529.0,18.0,3,2.0,1,1.0,1,3,1,1.0,2,3,402,
+R0700,33.0,Male,Bachelor's,Part-time,91762.0,13.0,4,5.0,5,3.0,4,8,4,4.0,4,3,275,"Solid interface, helps our organization save considerable time."
+R0701,18.0,Male,Student,Unemployed,8415.0,1.0,4,3.0,4,5.0,3,8,3,4.0,5,3,389,"Decent functionality, learning curve is moderate."
+R0702,48.0,Male,Master's,Part-time,95251.0,22.0,1,1.0,1,1.0,2,3,2,1.0,1,2,404,
+R0703,18.0,Male,High School,Student,14878.0,3.0,5,5.0,5,5.0,4,9,5,5.0,5,4,285,Support response time could definitely be faster.
+R0704,41.0,Female,Doctorate,Full-time,66784.0,10.0,4,4.0,5,4.0,3,8,3,3.0,3,3,376,
+R0705,28.0,Non-Binary,Master's,Self-employed,70930.0,8.0,5,3.0,4,3.0,4,8,4,4.0,4,3,342,
+R0706,22.0,Female,Student,Unemployed,11689.0,1.0,4,5.0,4,5.0,5,8,3,5.0,4,3,248,Really liked the quick responsiveness and customer support.
+R0707,21.0,Female,High School,Unemployed,5483.0,0.0,4,4.0,2,2.0,4,6,2,2.0,4,4,326,Pricing is somewhat high for the current feature set provided.
+R0708,23.0,Prefer not to say,Master's,Part-time,20000.0,3.0,3,3.0,3,4.0,5,8,5,4.0,4,4,328,Really liked the quick responsiveness and customer support.
+R0709,60.0,Prefer not to say,Bachelor's,Self-employed,94615.0,15.0,5,4.0,4,5.0,5,9,5,4.0,5,4,338,Pricing is somewhat high for the current feature set provided.
+R0710,31.0,Male,Associate Degree,Self-employed,75561.0,11.0,5,4.0,4,5.0,5,10,5,5.0,5,5,372,
+R0711,21.0,Male,High School,Student,24349.0,1.0,5,4.0,5,5.0,5,10,5,4.0,5,5,406,
+R0712,35.0,Female,Master's,Full-time,113689.0,3.0,4,5.0,4,5.0,4,10,4,5.0,4,5,325,"Solid interface, helps our organization save considerable time."
+R0713,36.0,Female,Bachelor's,Part-time,99521.0,13.0,3,2.0,2,1.0,3,4,3,1.0,2,3,295,
+R0714,18.0,Female,Student,Student,14293.0,2.0,5,4.0,3,4.0,3,7,5,5.0,5,4,355,Very satisfied with the ease of use and clean user interface.
+R0715,35.0,Male,Associate Degree,Full-time,76272.0,12.0,3,5.0,5,4.0,3,8,3,5.0,5,4,350,"Fair product overall, would love to see more automation options."
+R0716,36.0,Female,Associate Degree,Full-time,69419.0,16.0,3,3.0,5,4.0,5,7,5,4.0,3,4,429,
+R0717,18.0,Male,Bachelor's,Unemployed,6642.0,1.0,2,2.0,3,2.0,3,6,2,4.0,4,2,290,The platform experience is very smooth and intuitive.
+R0718,25.0,Female,Associate Degree,Self-employed,55074.0,2.0,2,4.0,2,2.0,2,5,3,2.0,4,4,440,
+R0719,32.0,Female,Bachelor's,Part-time,57623.0,12.0,3,4.0,2,2.0,2,6,4,3.0,2,3,337,"Great features overall, highly recommend for team workflows."
+R0720,39.0,Male,Bachelor's,Part-time,76290.0,19.0,5,5.0,3,3.0,3,7,5,4.0,3,5,327,"Average experience, meets basic expectations for survey needs."
+R0721,26.0,Male,Bachelor's,Full-time,58446.0,2.0,4,4.0,3,4.0,5,8,3,5.0,4,5,304,Really liked the quick responsiveness and customer support.
+R0722,37.0,Prefer not to say,Master's,Full-time,50145.0,9.0,3,3.0,2,4.0,3,5,3,2.0,2,4,363,
+R0723,49.0,Prefer not to say,Doctorate,Part-time,83142.0,7.0,2,1.0,3,3.0,2,4,2,1.0,2,2,317,Very satisfied with the ease of use and clean user interface.
+R0724,19.0,Female,High School,Student,21853.0,1.0,3,4.0,4,5.0,4,7,3,5.0,4,5,434,
+R0725,25.0,Female,Doctorate,Full-time,43560.0,5.0,3,3.0,3,3.0,3,6,4,3.0,4,4,325,Support response time could definitely be faster.
+R0726,39.0,Male,Associate Degree,Self-employed,99683.0,19.0,5,5.0,5,5.0,5,9,5,4.0,5,5,335,Frequent minor glitches and difficult navigation on mobile.
+R0727,30.0,Male,Bachelor's,Full-time,78793.0,10.0,2,2.0,3,4.0,3,5,2,2.0,3,3,289,"Great features overall, highly recommend for team workflows."
+R0728,56.0,Non-Binary,Associate Degree,Full-time,34808.0,28.0,4,3.0,2,2.0,2,5,4,2.0,2,4,351,"Average experience, meets basic expectations for survey needs."
+R0729,56.0,Female,Associate Degree,Self-employed,75169.0,3.0,1,3.0,3,1.0,2,3,1,1.0,2,1,328,
+R0730,30.0,Female,Bachelor's,Part-time,70490.0,10.0,3,2.0,2,3.0,4,5,4,4.0,4,3,422,Pricing is somewhat high for the current feature set provided.
+R0731,18.0,Non-Binary,Bachelor's,Unemployed,6097.0,0.0,3,3.0,3,5.0,3,7,5,3.0,3,4,432,Support response time could definitely be faster.
+R0732,31.0,Prefer not to say,Doctorate,Part-time,44196.0,11.0,5,3.0,4,3.0,4,7,5,4.0,3,5,366,
+R0733,38.0,Female,Master's,Self-employed,76199.0,7.0,4,4.0,4,2.0,4,6,3,3.0,4,4,359,"Average experience, meets basic expectations for survey needs."
+R0734,29.0,Male,Bachelor's,Self-employed,34565.0,9.0,4,5.0,4,4.0,4,10,5,5.0,4,4,297,
+R0735,35.0,Female,Bachelor's,Full-time,79068.0,15.0,3,2.0,4,2.0,4,5,2,3.0,2,4,342,Frequent minor glitches and difficult navigation on mobile.
+R0736,40.0,Prefer not to say,Bachelor's,Full-time,60471.0,12.0,3,2.0,3,3.0,3,5,3,3.0,4,3,341,Pricing is somewhat high for the current feature set provided.
+R0737,40.0,Female,Doctorate,Self-employed,72877.0,20.0,3,1.0,3,1.0,1,4,2,3.0,1,2,265,
+R0738,23.0,Prefer not to say,Bachelor's,Part-time,95771.0,3.0,1,1.0,3,3.0,1,3,3,3.0,3,3,423,"Good tool, though has room for occasional UX improvements."
+R0739,46.0,Prefer not to say,Master's,Self-employed,80803.0,11.0,5,4.0,3,5.0,5,8,3,3.0,5,5,267,
+R0740,33.0,Male,Associate Degree,Full-time,114056.0,13.0,2,3.0,4,2.0,3,5,3,3.0,2,3,377,
+R0741,31.0,Non-Binary,Doctorate,Self-employed,90715.0,4.0,2,4.0,3,3.0,3,6,3,4.0,2,2,263,"Fair product overall, would love to see more automation options."
+R0742,26.0,Female,Doctorate,Self-employed,47895.0,6.0,5,5.0,4,5.0,5,10,5,4.0,5,5,368,Very satisfied with the ease of use and clean user interface.
+R0743,41.0,Female,Bachelor's,Part-time,71154.0,21.0,5,5.0,3,3.0,3,8,4,3.0,5,4,287,"Solid interface, helps our organization save considerable time."
+R0744,33.0,Prefer not to say,Associate Degree,Part-time,62835.0,4.0,4,4.0,5,5.0,4,7,3,3.0,5,3,292,"Average experience, meets basic expectations for survey needs."
+R0745,37.0,Prefer not to say,Master's,Self-employed,56050.0,12.0,3,3.0,4,3.0,2,6,2,3.0,3,2,246,"Fair product overall, would love to see more automation options."
+R0746,19.0,Male,Student,Student,23856.0,2.0,4,5.0,5,4.0,5,10,5,4.0,4,4,243,Support response time could definitely be faster.
+R0747,18.0,Prefer not to say,Bachelor's,Part-time,24688.0,1.0,2,2.0,3,3.0,2,6,4,3.0,3,4,400,
+R0748,38.0,Non-Binary,Master's,Full-time,35509.0,4.0,5,5.0,4,4.0,5,10,5,5.0,5,5,422,Pricing is somewhat high for the current feature set provided.
+R0749,20.0,Prefer not to say,Bachelor's,Unemployed,11009.0,3.0,2,4.0,4,2.0,2,5,3,4.0,4,4,340,Pricing is somewhat high for the current feature set provided.
+R0750,23.0,Non-Binary,Bachelor's,Full-time,64824.0,3.0,4,5.0,5,4.0,5,10,5,5.0,5,4,381,"Great features overall, highly recommend for team workflows."
+R0751,35.0,Prefer not to say,Bachelor's,Full-time,89610.0,8.0,1,2.0,3,3.0,1,4,1,2.0,1,1,458,Frequent minor glitches and difficult navigation on mobile.
+R0752,18.0,Female,Bachelor's,Part-time,17917.0,0.0,4,5.0,3,5.0,4,8,4,4.0,4,4,291,"Average experience, meets basic expectations for survey needs."
+R0753,44.0,Non-Binary,Bachelor's,Full-time,94481.0,16.0,5,4.0,5,5.0,4,10,5,5.0,5,5,322,Support response time could definitely be faster.
+R0754,49.0,Non-Binary,Bachelor's,Full-time,64864.0,27.0,2,2.0,4,2.0,4,6,2,3.0,4,4,318,Really liked the quick responsiveness and customer support.
+R0755,18.0,Prefer not to say,Student,Unemployed,10117.0,0.0,2,2.0,1,1.0,2,4,1,1.0,2,1,264,"Fair product overall, would love to see more automation options."
+R0756,37.0,Prefer not to say,Associate Degree,Full-time,97172.0,13.0,2,4.0,3,3.0,4,6,3,3.0,4,2,314,
+R0757,18.0,Prefer not to say,High School,Student,25271.0,0.0,4,5.0,5,5.0,4,8,3,5.0,4,3,351,"Average experience, meets basic expectations for survey needs."
+R0758,28.0,Male,Associate Degree,Full-time,98943.0,8.0,5,4.0,5,5.0,5,9,5,5.0,5,4,402,Really liked the quick responsiveness and customer support.
+R0759,42.0,Male,Bachelor's,Part-time,51195.0,20.0,3,4.0,3,4.0,2,6,2,2.0,2,2,365,Support response time could definitely be faster.
+R0760,35.0,Male,Bachelor's,Part-time,101313.0,15.0,4,5.0,5,4.0,5,9,5,5.0,5,5,305,
+R0761,18.0,Male,Bachelor's,Student,5939.0,1.0,2,2.0,3,1.0,2,3,1,3.0,1,3,360,Really liked the quick responsiveness and customer support.
+R0762,28.0,Female,Associate Degree,Part-time,58107.0,5.0,2,3.0,3,2.0,2,5,3,3.0,2,3,342,
+R0763,22.0,Female,Bachelor's,Student,10760.0,3.0,1,1.0,3,2.0,2,4,3,2.0,1,1,274,
+R0764,47.0,Male,Bachelor's,Full-time,95513.0,12.0,4,5.0,5,5.0,3,7,5,5.0,4,3,324,
+R0765,46.0,Female,Bachelor's,Part-time,48442.0,18.0,2,2.0,3,2.0,2,5,3,2.0,2,2,268,"Great features overall, highly recommend for team workflows."
+R0766,43.0,Non-Binary,Doctorate,Self-employed,89491.0,8.0,3,4.0,4,4.0,3,6,4,3.0,3,4,312,"Solid interface, helps our organization save considerable time."
+R0767,21.0,Non-Binary,High School,Student,27548.0,2.0,4,5.0,5,5.0,4,9,5,5.0,5,5,304,Pricing is somewhat high for the current feature set provided.
+R0768,49.0,Non-Binary,Doctorate,Part-time,118472.0,5.0,5,5.0,4,5.0,5,10,5,4.0,5,4,398,"Decent functionality, learning curve is moderate."
+R0769,34.0,Non-Binary,Associate Degree,Self-employed,54793.0,14.0,4,4.0,3,3.0,2,5,2,3.0,3,2,290,Really liked the quick responsiveness and customer support.
+R0770,39.0,Male,Doctorate,Self-employed,85459.0,6.0,3,2.0,2,3.0,4,5,4,3.0,2,3,424,"Good tool, though has room for occasional UX improvements."
+R0771,41.0,Male,Bachelor's,Self-employed,37422.0,11.0,4,5.0,4,4.0,5,10,5,5.0,5,4,403,Support response time could definitely be faster.
+R0772,23.0,Prefer not to say,Associate Degree,Self-employed,65400.0,3.0,3,3.0,3,4.0,4,7,4,4.0,3,3,355,Frequent minor glitches and difficult navigation on mobile.
+R0773,55.0,Non-Binary,Associate Degree,Full-time,152747.0,20.0,3,2.0,4,4.0,2,6,3,2.0,3,2,376,"Decent functionality, learning curve is moderate."
+R0774,31.0,Female,Doctorate,Part-time,88362.0,2.0,3,2.0,3,4.0,3,6,3,3.0,3,2,393,"Good tool, though has room for occasional UX improvements."
+R0775,30.0,Prefer not to say,Bachelor's,Self-employed,119880.0,10.0,2,2.0,3,1.0,2,3,1,1.0,1,1,353,
+R0776,39.0,Non-Binary,Associate Degree,Full-time,91648.0,7.0,2,4.0,3,4.0,2,5,3,2.0,2,2,365,Really liked the quick responsiveness and customer support.
+R0777,43.0,Non-Binary,Doctorate,Part-time,59568.0,21.0,3,3.0,4,2.0,2,6,2,2.0,3,2,306,"Average experience, meets basic expectations for survey needs."
+R0778,21.0,Prefer not to say,Student,Student,13390.0,1.0,5,5.0,5,5.0,5,10,4,4.0,5,5,403,"Good tool, though has room for occasional UX improvements."
+R0779,44.0,Male,Master's,Part-time,90840.0,4.0,3,2.0,2,2.0,4,5,3,3.0,2,3,345,
+R0780,18.0,Male,Student,Unemployed,9075.0,2.0,3,4.0,3,4.0,2,5,2,2.0,3,3,335,Frequent minor glitches and difficult navigation on mobile.
+R0781,41.0,Male,Associate Degree,Full-time,96227.0,4.0,4,3.0,5,4.0,5,7,3,4.0,3,5,322,
+R0782,33.0,Female,Associate Degree,Full-time,37053.0,10.0,3,4.0,4,3.0,3,6,2,4.0,2,3,318,"Great features overall, highly recommend for team workflows."
+R0783,43.0,Prefer not to say,Associate Degree,Part-time,89380.0,12.0,3,3.0,3,2.0,2,6,4,3.0,2,3,370,
+R0784,34.0,Male,Doctorate,Part-time,75176.0,14.0,5,5.0,4,5.0,4,9,4,4.0,4,4,300,Frequent minor glitches and difficult navigation on mobile.
+R0785,41.0,Non-Binary,Master's,Full-time,85524.0,19.0,3,2.0,4,4.0,4,6,3,3.0,2,2,369,Pricing is somewhat high for the current feature set provided.
+R0786,28.0,Non-Binary,Associate Degree,Full-time,21166.0,7.0,2,3.0,4,3.0,4,6,4,2.0,2,2,405,Pricing is somewhat high for the current feature set provided.
+R0787,28.0,Prefer not to say,Doctorate,Part-time,53430.0,8.0,4,5.0,3,3.0,3,8,4,3.0,3,5,381,"Good tool, though has room for occasional UX improvements."
+R0788,29.0,Female,Master's,Self-employed,101498.0,9.0,2,4.0,2,4.0,3,6,4,2.0,3,2,377,The platform experience is very smooth and intuitive.
+R0789,41.0,Female,Doctorate,Full-time,40851.0,18.0,4,4.0,4,4.0,5,10,5,5.0,5,5,412,Very satisfied with the ease of use and clean user interface.
+R0790,36.0,Prefer not to say,Doctorate,Self-employed,65768.0,16.0,3,3.0,4,3.0,4,6,2,3.0,4,4,348,The platform experience is very smooth and intuitive.
+R0791,18.0,Male,Bachelor's,Student,12669.0,1.0,4,3.0,3,5.0,5,8,4,3.0,5,3,364,
+R0792,47.0,Prefer not to say,Bachelor's,Self-employed,37122.0,27.0,3,3.0,2,3.0,1,4,3,2.0,2,2,413,Very satisfied with the ease of use and clean user interface.
+R0793,24.0,Non-Binary,Master's,Full-time,57869.0,4.0,5,5.0,5,4.0,5,10,5,5.0,5,4,330,"Fair product overall, would love to see more automation options."
+R0794,26.0,Male,Associate Degree,Part-time,98299.0,6.0,5,5.0,5,5.0,4,10,5,5.0,4,5,448,
+R0795,26.0,Female,Master's,Self-employed,64194.0,6.0,4,4.0,5,5.0,4,10,5,5.0,4,4,330,
+R0796,39.0,Non-Binary,Doctorate,Part-time,71162.0,19.0,4,2.0,2,4.0,3,5,4,2.0,3,4,423,Very satisfied with the ease of use and clean user interface.
+R0797,46.0,Male,Bachelor's,Self-employed,45363.0,13.0,5,5.0,4,4.0,4,7,4,4.0,5,4,371,
+R0798,50.0,Prefer not to say,Doctorate,Part-time,62630.0,6.0,1,2.0,1,2.0,3,3,2,2.0,1,2,322,Support response time could definitely be faster.
+R0799,28.0,Prefer not to say,Master's,Self-employed,62323.0,8.0,3,2.0,2,4.0,3,6,4,4.0,4,3,239,"Average experience, meets basic expectations for survey needs."
+R0800,19.0,Prefer not to say,Bachelor's,Part-time,29266.0,3.0,4,2.0,3,2.0,2,6,2,4.0,4,3,344,
+R0801,31.0,Non-Binary,Bachelor's,Self-employed,51894.0,6.0,5,4.0,5,5.0,5,9,4,4.0,5,5,393,
+R0802,45.0,Female,Doctorate,Part-time,28845.0,17.0,2,1.0,1,3.0,3,3,3,1.0,3,1,284,"Fair product overall, would love to see more automation options."
+R0803,18.0,Male,High School,Unemployed,10133.0,1.0,5,4.0,5,3.0,4,7,3,3.0,3,3,300,Really liked the quick responsiveness and customer support.
+R0804,18.0,Female,High School,Student,12186.0,0.0,4,5.0,5,5.0,4,9,5,5.0,5,4,332,"Decent functionality, learning curve is moderate."
+R0805,36.0,Non-Binary,Associate Degree,Part-time,76733.0,16.0,3,2.0,4,2.0,2,5,4,4.0,2,2,296,Pricing is somewhat high for the current feature set provided.
+R0806,35.0,Male,Associate Degree,Self-employed,61332.0,11.0,5,3.0,5,4.0,4,8,4,4.0,5,3,323,"Average experience, meets basic expectations for survey needs."
+R0807,52.0,Male,Bachelor's,Self-employed,108511.0,16.0,4,3.0,2,4.0,3,5,4,4.0,4,4,262,"Good tool, though has room for occasional UX improvements."
+R0808,43.0,Male,Associate Degree,Part-time,95284.0,16.0,3,3.0,4,5.0,5,7,4,5.0,5,4,271,"Great features overall, highly recommend for team workflows."
+R0809,43.0,Male,Doctorate,Part-time,113448.0,23.0,5,5.0,5,4.0,5,10,5,4.0,5,5,272,"Fair product overall, would love to see more automation options."
+R0810,23.0,Male,Doctorate,Full-time,100441.0,3.0,5,5.0,4,5.0,5,8,3,3.0,3,5,356,
+R0811,40.0,Female,Bachelor's,Self-employed,83514.0,20.0,5,4.0,5,4.0,4,9,5,5.0,5,4,363,
+R0812,19.0,Non-Binary,High School,Student,22528.0,0.0,5,5.0,5,4.0,4,10,4,5.0,5,5,288,
+R0813,52.0,Male,Master's,Self-employed,76094.0,17.0,5,5.0,4,4.0,5,9,5,5.0,4,4,324,Support response time could definitely be faster.
+R0814,30.0,Female,Master's,Full-time,34411.0,10.0,3,4.0,4,5.0,5,7,4,3.0,5,5,333,Pricing is somewhat high for the current feature set provided.
+R0815,39.0,Prefer not to say,Master's,Full-time,65365.0,19.0,3,4.0,3,3.0,4,5,2,3.0,3,4,365,Really liked the quick responsiveness and customer support.
+R0816,24.0,Female,Master's,Part-time,71476.0,4.0,2,3.0,2,2.0,4,6,2,2.0,3,3,358,"Good tool, though has room for occasional UX improvements."
+R0817,36.0,Female,Master's,Self-employed,34863.0,4.0,5,4.0,5,5.0,5,10,5,5.0,4,5,313,Really liked the quick responsiveness and customer support.
+R0818,52.0,Prefer not to say,Doctorate,Part-time,62688.0,2.0,3,3.0,3,2.0,3,5,2,2.0,4,4,340,Support response time could definitely be faster.
+R0819,33.0,Female,Master's,Self-employed,114205.0,4.0,4,4.0,4,2.0,3,5,3,4.0,4,4,417,"Decent functionality, learning curve is moderate."
+R0820,42.0,Prefer not to say,Master's,Self-employed,50668.0,22.0,2,2.0,3,4.0,2,6,3,3.0,3,2,361,
+R0821,40.0,Female,Bachelor's,Full-time,57534.0,19.0,5,5.0,5,5.0,4,10,4,5.0,5,5,287,
+R0822,52.0,Prefer not to say,Master's,Full-time,67479.0,16.0,4,3.0,3,2.0,3,6,2,2.0,2,2,436,"Solid interface, helps our organization save considerable time."
+R0823,44.0,Prefer not to say,Bachelor's,Full-time,85196.0,24.0,1,1.0,1,1.0,1,4,1,2.0,1,2,367,Support response time could definitely be faster.
+R0824,18.0,Male,Bachelor's,Student,20419.0,3.0,5,4.0,5,4.0,4,10,5,4.0,5,5,352,"Good tool, though has room for occasional UX improvements."
+R0825,43.0,Male,Associate Degree,Part-time,97182.0,11.0,5,4.0,5,3.0,5,8,4,5.0,5,5,294,
+R0826,34.0,Non-Binary,Associate Degree,Part-time,92083.0,14.0,5,4.0,4,4.0,5,9,5,5.0,5,4,327,
+R0827,45.0,Male,Bachelor's,Full-time,134096.0,24.0,5,5.0,4,4.0,5,9,5,5.0,5,5,292,Really liked the quick responsiveness and customer support.
+R0828,18.0,Female,Bachelor's,Unemployed,27383.0,3.0,4,5.0,5,5.0,4,9,4,5.0,4,5,406,The platform experience is very smooth and intuitive.
+R0829,41.0,Non-Binary,Bachelor's,Part-time,128534.0,21.0,3,5.0,4,4.0,5,7,3,4.0,5,5,294,"Average experience, meets basic expectations for survey needs."
+R0830,43.0,Female,Bachelor's,Part-time,49566.0,14.0,3,2.0,3,2.0,2,4,1,2.0,2,3,243,"Solid interface, helps our organization save considerable time."
+R0831,18.0,Male,High School,Part-time,21233.0,2.0,2,4.0,3,3.0,4,6,2,4.0,3,3,307,
+R0832,43.0,Non-Binary,Bachelor's,Full-time,65321.0,11.0,5,5.0,5,4.0,5,10,4,5.0,4,5,337,
+R0833,34.0,Non-Binary,Associate Degree,Part-time,27008.0,14.0,4,5.0,4,5.0,4,10,5,5.0,5,4,339,Very satisfied with the ease of use and clean user interface.
+R0834,26.0,Non-Binary,Doctorate,Self-employed,62671.0,6.0,5,3.0,3,5.0,5,7,3,3.0,5,3,426,
+R0835,20.0,Prefer not to say,Student,Part-time,8987.0,0.0,5,4.0,4,5.0,5,10,4,5.0,5,5,388,Frequent minor glitches and difficult navigation on mobile.
+R0836,39.0,Male,Doctorate,Full-time,49028.0,4.0,5,4.0,5,4.0,4,9,5,5.0,5,5,348,Support response time could definitely be faster.
+R0837,35.0,Prefer not to say,Doctorate,Full-time,57641.0,2.0,5,4.0,4,4.0,5,8,4,4.0,5,3,359,
+R0838,22.0,Female,Bachelor's,Student,11248.0,0.0,4,2.0,3,4.0,4,6,2,3.0,4,2,272,"Great features overall, highly recommend for team workflows."
+R0839,66.0,Prefer not to say,Other,Retired,46413.0,27.0,5,5.0,5,5.0,5,8,5,5.0,3,5,414,Frequent minor glitches and difficult navigation on mobile.
+R0840,45.0,Prefer not to say,Associate Degree,Self-employed,63329.0,10.0,5,4.0,3,4.0,3,8,3,4.0,4,5,299,Pricing is somewhat high for the current feature set provided.
+R0841,45.0,Male,Associate Degree,Part-time,46361.0,25.0,5,4.0,5,5.0,5,9,5,5.0,5,5,258,
+R0842,41.0,Prefer not to say,Master's,Part-time,75225.0,21.0,2,4.0,2,3.0,4,5,4,3.0,3,3,403,Really liked the quick responsiveness and customer support.
+R0843,18.0,Prefer not to say,Bachelor's,Unemployed,17578.0,1.0,5,5.0,4,4.0,5,9,4,4.0,5,5,362,Pricing is somewhat high for the current feature set provided.
+R0844,30.0,Prefer not to say,Bachelor's,Full-time,98045.0,10.0,3,2.0,4,2.0,2,5,4,4.0,3,3,368,"Average experience, meets basic expectations for survey needs."
+R0845,38.0,Male,Doctorate,Full-time,90171.0,12.0,3,4.0,4,4.0,2,5,2,4.0,3,3,463,Support response time could definitely be faster.
+R0846,21.0,Prefer not to say,Student,Part-time,9009.0,2.0,3,4.0,2,4.0,2,5,2,2.0,4,4,280,Support response time could definitely be faster.
+R0847,39.0,Prefer not to say,Associate Degree,Self-employed,49074.0,16.0,5,5.0,5,4.0,3,7,4,4.0,4,3,384,"Decent functionality, learning curve is moderate."
+R0848,35.0,Prefer not to say,Doctorate,Self-employed,118615.0,14.0,3,3.0,3,5.0,5,7,4,5.0,4,5,323,"Good tool, though has room for occasional UX improvements."
+R0849,38.0,Female,Doctorate,Self-employed,55508.0,7.0,3,3.0,3,3.0,2,5,3,3.0,4,2,322,Support response time could definitely be faster.
+R0850,35.0,Non-Binary,Master's,Full-time,36819.0,8.0,5,4.0,4,5.0,4,9,4,5.0,4,5,254,
+R0851,32.0,Male,Associate Degree,Full-time,98321.0,12.0,5,5.0,5,4.0,4,9,5,5.0,4,5,392,Very satisfied with the ease of use and clean user interface.
+R0852,32.0,Male,Associate Degree,Full-time,98321.0,12.0,5,5.0,5,4.0,4,9,5,5.0,4,5,392,Very satisfied with the ease of use and clean user interface.
+R0853,40.0,Prefer not to say,Associate Degree,Full-time,92834.0,12.0,4,2.0,2,3.0,3,5,3,4.0,2,2,342,"Solid interface, helps our organization save considerable time."
+R0854,40.0,Prefer not to say,Associate Degree,Full-time,92834.0,12.0,4,2.0,2,3.0,3,5,3,4.0,2,2,342,"Solid interface, helps our organization save considerable time."
+R0855,38.0,Female,Bachelor's,Full-time,79161.0,18.0,5,5.0,4,4.0,5,9,5,5.0,4,5,369,"Fair product overall, would love to see more automation options."
+R0856,38.0,Female,Bachelor's,Full-time,79161.0,18.0,5,5.0,4,4.0,5,9,5,5.0,4,5,369,"Fair product overall, would love to see more automation options."
+R0857,33.0,Female,Associate Degree,Self-employed,81741.0,13.0,4,2.0,4,4.0,2,5,3,2.0,2,4,326,Support response time could definitely be faster.
+R0858,33.0,Female,Associate Degree,Self-employed,81741.0,13.0,4,2.0,4,4.0,2,5,3,2.0,2,4,326,Support response time could definitely be faster.
+R0859,48.0,Male,Associate Degree,Part-time,24073.0,27.0,5,4.0,4,5.0,5,9,5,5.0,5,4,434,Very satisfied with the ease of use and clean user interface.
+R0860,48.0,Male,Associate Degree,Part-time,24073.0,27.0,5,4.0,4,5.0,5,9,5,5.0,5,4,434,Very satisfied with the ease of use and clean user interface.
+R0861,27.0,Non-Binary,Doctorate,Full-time,90823.0,7.0,4,4.0,4,4.0,4,5,4,3.0,4,4,352,Frequent minor glitches and difficult navigation on mobile.
+R0862,27.0,Non-Binary,Doctorate,Full-time,90823.0,7.0,4,4.0,4,4.0,4,5,4,3.0,4,4,352,Frequent minor glitches and difficult navigation on mobile.
+R0863,18.0,Male,Bachelor's,Student,13642.0,3.0,4,3.0,4,3.0,3,7,5,5.0,5,4,356,Frequent minor glitches and difficult navigation on mobile.
+R0864,18.0,Male,Bachelor's,Student,13642.0,3.0,4,3.0,4,3.0,3,7,5,5.0,5,4,356,Frequent minor glitches and difficult navigation on mobile.
+R0865,46.0,Non-Binary,Master's,Part-time,94791.0,24.0,4,4.0,4,2.0,4,6,4,3.0,2,3,377,"Solid interface, helps our organization save considerable time."
+R0866,46.0,Non-Binary,Master's,Part-time,94791.0,24.0,4,4.0,4,2.0,4,6,4,3.0,2,3,377,"Solid interface, helps our organization save considerable time."
+R0867,36.0,Male,Associate Degree,Full-time,81124.0,9.0,3,3.0,2,3.0,2,6,4,3.0,2,3,309,"Good tool, though has room for occasional UX improvements."
+R0868,36.0,Male,Associate Degree,Full-time,81124.0,9.0,3,3.0,2,3.0,2,6,4,3.0,2,3,309,"Good tool, though has room for occasional UX improvements."
+R0869,38.0,Female,Bachelor's,Full-time,79161.0,18.0,5,5.0,4,4.0,5,9,5,5.0,4,5,369,"Fair product overall, would love to see more automation options."
+R0870,38.0,Female,Bachelor's,Full-time,79161.0,18.0,5,5.0,4,4.0,5,9,5,5.0,4,5,369,"Fair product overall, would love to see more automation options."
+R0871,49.0,Prefer not to say,Doctorate,Full-time,114489.0,4.0,2,3.0,3,3.0,4,6,3,4.0,2,3,308,"Fair product overall, would love to see more automation options."
+R0872,49.0,Prefer not to say,Doctorate,Full-time,114489.0,4.0,2,3.0,3,3.0,4,6,3,4.0,2,3,308,"Fair product overall, would love to see more automation options."
+R0873,38.0,Male,Master's,Full-time,70340.0,18.0,4,3.0,4,4.0,5,8,3,5.0,4,5,315,"Fair product overall, would love to see more automation options."
+R0874,38.0,Male,Master's,Full-time,70340.0,18.0,4,3.0,4,4.0,5,8,3,5.0,4,5,315,"Fair product overall, would love to see more automation options."
+R0875,46.0,Male,Associate Degree,Full-time,81360.0,6.0,3,4.0,4,5.0,4,8,4,4.0,4,5,360,"Great features overall, highly recommend for team workflows."
+R0876,46.0,Male,Associate Degree,Full-time,81360.0,6.0,3,4.0,4,5.0,4,8,4,4.0,4,5,360,"Great features overall, highly recommend for team workflows."
+R0877,32.0,Female,Doctorate,Self-employed,62839.0,12.0,5,5.0,5,5.0,5,9,5,4.0,5,5,352,
+R0878,32.0,Female,Doctorate,Self-employed,62839.0,12.0,5,5.0,5,5.0,5,9,5,4.0,5,5,352,
+R0879,34.0,Prefer not to say,Doctorate,Part-time,131894.0,10.0,2,4.0,3,2.0,3,5,4,3.0,3,2,364,
+R0880,34.0,Prefer not to say,Doctorate,Part-time,131894.0,10.0,2,4.0,3,2.0,3,5,4,3.0,3,2,364,
+R0881,35.0,Non-Binary,Bachelor's,Self-employed,52879.0,3.0,4,2.0,2,3.0,4,5,4,2.0,4,2,357,"Decent functionality, learning curve is moderate."
+R0882,35.0,Non-Binary,Bachelor's,Self-employed,52879.0,3.0,4,2.0,2,3.0,4,5,4,2.0,4,2,357,"Decent functionality, learning curve is moderate."
+R0883,18.0,Non-Binary,Bachelor's,Part-time,12121.0,2.0,5,5.0,5,5.0,4,9,4,4.0,4,4,334,Frequent minor glitches and difficult navigation on mobile.
+R0884,18.0,Non-Binary,Bachelor's,Part-time,12121.0,2.0,5,5.0,5,5.0,4,9,4,4.0,4,4,334,Frequent minor glitches and difficult navigation on mobile.
+R0885,32.0,Prefer not to say,Master's,Part-time,54362.0,9.0,4,3.0,4,5.0,5,8,4,4.0,4,5,320,"Great features overall, highly recommend for team workflows."
+R0886,32.0,Prefer not to say,Master's,Part-time,54362.0,9.0,4,3.0,4,5.0,5,8,4,4.0,4,5,320,"Great features overall, highly recommend for team workflows."
+R0887,40.0,Male,Master's,Full-time,89827.0,20.0,5,5.0,5,5.0,4,10,4,4.0,4,4,321,"Fair product overall, would love to see more automation options."
+R0888,40.0,Male,Master's,Full-time,89827.0,20.0,5,5.0,5,5.0,4,10,4,4.0,4,4,321,"Fair product overall, would love to see more automation options."
+R0889,44.0,Non-Binary,Doctorate,Self-employed,69938.0,5.0,5,4.0,4,5.0,5,9,4,5.0,5,5,343,
+R0890,44.0,Non-Binary,Doctorate,Self-employed,69938.0,5.0,5,4.0,4,5.0,5,9,4,5.0,5,5,343,
+R0891,29.0,Female,Master's,Full-time,82000.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,290,The survey platform response speed is remarkably fast and the customer support was helpful throughout.
+R0892,29.0,Female,Master's,Full-time,82500.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,295,The survey platform response speed is remarkably fast and the customer support was very helpful throughout!
+R0893,29.0,Female,Master's,Full-time,82000.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,290,The survey platform response speed is remarkably fast and the customer support was helpful throughout.
+R0894,29.0,Female,Master's,Full-time,82500.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,295,The survey platform response speed is remarkably fast and the customer support was very helpful throughout!
+R0895,29.0,Female,Master's,Full-time,82000.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,290,The survey platform response speed is remarkably fast and the customer support was helpful throughout.
+R0896,29.0,Female,Master's,Full-time,82500.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,295,The survey platform response speed is remarkably fast and the customer support was very helpful throughout!
+R0897,29.0,Female,Master's,Full-time,82000.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,290,The survey platform response speed is remarkably fast and the customer support was helpful throughout.
+R0898,29.0,Female,Master's,Full-time,82500.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,295,The survey platform response speed is remarkably fast and the customer support was very helpful throughout!
+R0899,29.0,Female,Master's,Full-time,82000.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,290,The survey platform response speed is remarkably fast and the customer support was helpful throughout.
+R0900,29.0,Female,Master's,Full-time,82500.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,295,The survey platform response speed is remarkably fast and the customer support was very helpful throughout!
+R0901,29.0,Female,Master's,Full-time,82000.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,290,The survey platform response speed is remarkably fast and the customer support was helpful throughout.
+R0902,29.0,Female,Master's,Full-time,82500.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,295,The survey platform response speed is remarkably fast and the customer support was very helpful throughout!
+R0903,29.0,Female,Master's,Full-time,82000.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,290,The survey platform response speed is remarkably fast and the customer support was helpful throughout.
+R0904,29.0,Female,Master's,Full-time,82500.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,295,The survey platform response speed is remarkably fast and the customer support was very helpful throughout!
+R0905,29.0,Female,Master's,Full-time,82000.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,290,The survey platform response speed is remarkably fast and the customer support was helpful throughout.
+R0906,29.0,Female,Master's,Full-time,82500.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,295,The survey platform response speed is remarkably fast and the customer support was very helpful throughout!
+R0907,29.0,Female,Master's,Full-time,82000.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,290,The survey platform response speed is remarkably fast and the customer support was helpful throughout.
+R0908,29.0,Female,Master's,Full-time,82500.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,295,The survey platform response speed is remarkably fast and the customer support was very helpful throughout!
+R0909,29.0,Female,Master's,Full-time,82000.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,290,The survey platform response speed is remarkably fast and the customer support was helpful throughout.
+R0910,29.0,Female,Master's,Full-time,82500.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,295,The survey platform response speed is remarkably fast and the customer support was very helpful throughout!
+R0911,29.0,Female,Master's,Full-time,82000.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,290,The survey platform response speed is remarkably fast and the customer support was helpful throughout.
+R0912,29.0,Female,Master's,Full-time,82500.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,295,The survey platform response speed is remarkably fast and the customer support was very helpful throughout!
+R0913,29.0,Female,Master's,Full-time,82000.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,290,The survey platform response speed is remarkably fast and the customer support was helpful throughout.
+R0914,29.0,Female,Master's,Full-time,82500.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,295,The survey platform response speed is remarkably fast and the customer support was very helpful throughout!
+R0915,29.0,Female,Master's,Full-time,82000.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,290,The survey platform response speed is remarkably fast and the customer support was helpful throughout.
+R0916,29.0,Female,Master's,Full-time,82500.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,295,The survey platform response speed is remarkably fast and the customer support was very helpful throughout!
+R0917,29.0,Female,Master's,Full-time,82000.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,290,The survey platform response speed is remarkably fast and the customer support was helpful throughout.
+R0918,29.0,Female,Master's,Full-time,82500.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,295,The survey platform response speed is remarkably fast and the customer support was very helpful throughout!
+R0919,29.0,Female,Master's,Full-time,82000.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,290,The survey platform response speed is remarkably fast and the customer support was helpful throughout.
+R0920,29.0,Female,Master's,Full-time,82500.0,6.0,4,4.0,4,4.0,4,8,4,4.0,4,4,295,The survey platform response speed is remarkably fast and the customer support was very helpful throughout!
+R0921,31.0,Male,Bachelor's,Full-time,65000.0,7.0,5,5.0,5,5.0,5,10,5,5.0,5,5,45,Great great great great great
+R0922,42.0,Female,Bachelor's,Part-time,40000.0,12.0,1,1.0,1,1.0,1,1,1,1.0,1,1,38,bad bad bad bad bad
+R0923,26.0,Non-Binary,High School,Student,12000.0,1.0,3,3.0,3,3.0,3,5,3,3.0,3,3,210,N/A
+R0924,31.0,Male,Bachelor's,Full-time,65000.0,7.0,5,5.0,5,5.0,5,10,5,5.0,5,5,45,Great great great great great
+R0925,42.0,Female,Bachelor's,Part-time,40000.0,12.0,1,1.0,1,1.0,1,1,1,1.0,1,1,38,bad bad bad bad bad
+R0926,26.0,Non-Binary,High School,Student,12000.0,1.0,3,3.0,3,3.0,3,5,3,3.0,3,3,210,N/A
+R0927,31.0,Male,Bachelor's,Full-time,65000.0,7.0,5,5.0,5,5.0,5,10,5,5.0,5,5,45,Great great great great great
+R0928,42.0,Female,Bachelor's,Part-time,40000.0,12.0,1,1.0,1,1.0,1,1,1,1.0,1,1,38,bad bad bad bad bad
+R0929,26.0,Non-Binary,High School,Student,12000.0,1.0,3,3.0,3,3.0,3,5,3,3.0,3,3,210,N/A
+R0930,31.0,Male,Bachelor's,Full-time,65000.0,7.0,5,5.0,5,5.0,5,10,5,5.0,5,5,45,Great great great great great
+R0931,42.0,Female,Bachelor's,Part-time,40000.0,12.0,1,1.0,1,1.0,1,1,1,1.0,1,1,38,bad bad bad bad bad
+R0932,26.0,Non-Binary,High School,Student,12000.0,1.0,3,3.0,3,3.0,3,5,3,3.0,3,3,210,N/A
+R0933,31.0,Male,Bachelor's,Full-time,65000.0,7.0,5,5.0,5,5.0,5,10,5,5.0,5,5,45,Great great great great great
+R0934,42.0,Female,Bachelor's,Part-time,40000.0,12.0,1,1.0,1,1.0,1,1,1,1.0,1,1,38,bad bad bad bad bad
+R0935,26.0,Non-Binary,High School,Student,12000.0,1.0,3,3.0,3,3.0,3,5,3,3.0,3,3,210,N/A
+R0936,31.0,Male,Bachelor's,Full-time,65000.0,7.0,5,5.0,5,5.0,5,10,5,5.0,5,5,45,Great great great great great
+R0937,42.0,Female,Bachelor's,Part-time,40000.0,12.0,1,1.0,1,1.0,1,1,1,1.0,1,1,38,bad bad bad bad bad
+R0938,26.0,Non-Binary,High School,Student,12000.0,1.0,3,3.0,3,3.0,3,5,3,3.0,3,3,210,N/A
+R0939,31.0,Male,Bachelor's,Full-time,65000.0,7.0,5,5.0,5,5.0,5,10,5,5.0,5,5,45,Great great great great great
+R0940,42.0,Female,Bachelor's,Part-time,40000.0,12.0,1,1.0,1,1.0,1,1,1,1.0,1,1,38,bad bad bad bad bad
+R0941,26.0,Non-Binary,High School,Student,12000.0,1.0,3,3.0,3,3.0,3,5,3,3.0,3,3,210,N/A
+R0942,31.0,Male,Bachelor's,Full-time,65000.0,7.0,5,5.0,5,5.0,5,10,5,5.0,5,5,45,Great great great great great
+R0943,42.0,Female,Bachelor's,Part-time,40000.0,12.0,1,1.0,1,1.0,1,1,1,1.0,1,1,38,bad bad bad bad bad
+R0944,26.0,Non-Binary,High School,Student,12000.0,1.0,3,3.0,3,3.0,3,5,3,3.0,3,3,210,N/A
+R0945,31.0,Male,Bachelor's,Full-time,65000.0,7.0,5,5.0,5,5.0,5,10,5,5.0,5,5,45,Great great great great great
+R0946,42.0,Female,Bachelor's,Part-time,40000.0,12.0,1,1.0,1,1.0,1,1,1,1.0,1,1,38,bad bad bad bad bad
+R0947,26.0,Non-Binary,High School,Student,12000.0,1.0,3,3.0,3,3.0,3,5,3,3.0,3,3,210,N/A
+R0948,31.0,Male,Bachelor's,Full-time,65000.0,7.0,5,5.0,5,5.0,5,10,5,5.0,5,5,45,Great great great great great
+R0949,42.0,Female,Bachelor's,Part-time,40000.0,12.0,1,1.0,1,1.0,1,1,1,1.0,1,1,38,bad bad bad bad bad
+R0950,26.0,Non-Binary,High School,Student,12000.0,1.0,3,3.0,3,3.0,3,5,3,3.0,3,3,210,N/A
+R0951,43.0,Male,Other,Full-time,51437.0,3.0,5,3.0,3,4.0,5,2,3,1.0,4,1,17,quick test
+R0952,45.0,Non-Binary,Bachelor's,Unemployed,73327.0,14.0,1,1.0,2,2.0,5,7,2,2.0,3,4,8,quick test
+R0953,35.0,Male,Other,Self-employed,48520.0,3.0,2,1.0,5,2.0,1,7,1,4.0,5,5,9,quick test
+R0954,42.0,Male,High School,Self-employed,75087.0,5.0,5,4.0,5,2.0,3,8,5,2.0,3,2,10,quick test
+R0955,41.0,Prefer not to say,Doctorate,Retired,55703.0,10.0,3,5.0,4,3.0,1,4,1,3.0,4,4,11,quick test
+R0956,27.0,Prefer not to say,High School,Part-time,60456.0,6.0,1,3.0,4,2.0,4,8,5,4.0,2,1,10,quick test
+R0957,28.0,Male,Doctorate,Full-time,66848.0,13.0,3,3.0,3,4.0,4,8,4,4.0,3,1,10,quick test
+R0958,35.0,Male,Master's,Retired,83642.0,1.0,3,4.0,4,2.0,5,3,5,2.0,1,5,15,quick test
+R0959,30.0,Male,Associate Degree,Unemployed,31305.0,12.0,1,4.0,1,3.0,3,9,1,1.0,5,2,11,quick test
+R0960,37.0,Male,Bachelor's,Unemployed,55921.0,14.0,2,3.0,2,3.0,3,7,2,5.0,2,1,6,quick test
+R0961,47.0,Female,Associate Degree,Full-time,62866.0,7.0,4,1.0,2,3.0,3,1,2,2.0,1,3,17,quick test
+R0962,23.0,Prefer not to say,Other,Self-employed,38597.0,14.0,3,1.0,1,1.0,5,7,1,1.0,5,5,8,quick test
+R0963,23.0,Prefer not to say,Bachelor's,Unemployed,86315.0,5.0,3,4.0,5,1.0,3,5,4,2.0,1,3,16,quick test
+R0964,38.0,Prefer not to say,Doctorate,Student,58149.0,2.0,2,4.0,5,3.0,4,5,5,5.0,2,4,6,quick test
+R0965,35.0,Prefer not to say,Master's,Unemployed,76830.0,2.0,4,2.0,5,1.0,4,4,4,3.0,4,5,7,quick test
+R0966,40.0,Non-Binary,Master's,Part-time,83063.0,11.0,1,1.0,5,2.0,2,8,5,2.0,1,2,12,quick test
+R0967,39.0,Prefer not to say,Associate Degree,Retired,85027.0,10.0,2,1.0,4,3.0,4,5,3,2.0,1,3,17,quick test
+R0968,38.0,Prefer not to say,High School,Student,75245.0,4.0,5,4.0,5,4.0,3,4,3,4.0,4,5,14,quick test
+R0969,47.0,Female,High School,Self-employed,75826.0,2.0,4,2.0,1,2.0,5,2,2,2.0,4,1,6,quick test
+R0970,48.0,Prefer not to say,Doctorate,Part-time,71036.0,13.0,5,4.0,2,5.0,4,7,1,3.0,1,4,10,quick test
+R0971,43.0,Non-Binary,Associate Degree,Student,70311.0,15.0,3,5.0,2,2.0,3,9,2,5.0,3,5,15,quick test
+R0972,28.0,Prefer not to say,Doctorate,Part-time,51638.0,15.0,2,2.0,5,4.0,1,6,4,2.0,2,4,7,quick test
+R0973,20.0,Non-Binary,Other,Part-time,43059.0,12.0,1,5.0,4,3.0,1,1,5,4.0,5,2,7,quick test
+R0974,31.0,Male,Master's,Retired,30925.0,15.0,2,3.0,3,4.0,5,5,3,5.0,4,3,14,quick test
+R0975,37.0,Male,High School,Unemployed,39989.0,2.0,2,3.0,2,3.0,5,2,2,5.0,5,4,11,quick test
+R0976,210.0,Male,Bachelor's,Full-time,70000.0,8.0,4,4.0,3,4.0,4,8,4,4.0,3,4,310,Standard response with age anomaly
+R0977,0.0,Male,Bachelor's,Full-time,70000.0,8.0,4,4.0,3,4.0,4,8,4,4.0,3,4,310,Standard response with age anomaly
+R0978,142.0,Male,Bachelor's,Full-time,70000.0,8.0,4,4.0,3,4.0,4,8,4,4.0,3,4,310,Standard response with age anomaly
+R0979,142.0,Male,Bachelor's,Full-time,70000.0,8.0,4,4.0,3,4.0,4,8,4,4.0,3,4,310,Standard response with age anomaly
+R0980,-5.0,Male,Bachelor's,Full-time,70000.0,8.0,4,4.0,3,4.0,4,8,4,4.0,3,4,310,Standard response with age anomaly
+R0981,142.0,Male,Bachelor's,Full-time,70000.0,8.0,4,4.0,3,4.0,4,8,4,4.0,3,4,310,Standard response with age anomaly
+R0982,142.0,Male,Bachelor's,Full-time,70000.0,8.0,4,4.0,3,4.0,4,8,4,4.0,3,4,310,Standard response with age anomaly
+R0983,-5.0,Male,Bachelor's,Full-time,70000.0,8.0,4,4.0,3,4.0,4,8,4,4.0,3,4,310,Standard response with age anomaly
+R0984,142.0,Male,Bachelor's,Full-time,70000.0,8.0,4,4.0,3,4.0,4,8,4,4.0,3,4,310,Standard response with age anomaly
+R0985,142.0,Male,Bachelor's,Full-time,70000.0,8.0,4,4.0,3,4.0,4,8,4,4.0,3,4,310,Standard response with age anomaly
+R0986,35.0,Female,Master's,Full-time,85000.0,10.0,9,0.0,4,4.0,4,15,4,4.0,4,4,320,Invalid rating scale inputs
+R0987,35.0,Female,Master's,Full-time,85000.0,10.0,9,0.0,4,4.0,4,15,4,4.0,4,4,320,Invalid rating scale inputs
+R0988,35.0,Female,Master's,Full-time,85000.0,10.0,9,0.0,4,4.0,4,15,4,4.0,4,4,320,Invalid rating scale inputs
+R0989,35.0,Female,Master's,Full-time,85000.0,10.0,9,0.0,4,4.0,4,15,4,4.0,4,4,320,Invalid rating scale inputs
+R0990,35.0,Female,Master's,Full-time,85000.0,10.0,9,0.0,4,4.0,4,15,4,4.0,4,4,320,Invalid rating scale inputs
+R0991,35.0,Female,Master's,Full-time,85000.0,10.0,9,0.0,4,4.0,4,15,4,4.0,4,4,320,Invalid rating scale inputs
+R0992,35.0,Female,Master's,Full-time,85000.0,10.0,9,0.0,4,4.0,4,15,4,4.0,4,4,320,Invalid rating scale inputs
+R0993,35.0,Female,Master's,Full-time,85000.0,10.0,9,0.0,4,4.0,4,15,4,4.0,4,4,320,Invalid rating scale inputs
+R0994,35.0,Female,Master's,Full-time,85000.0,10.0,9,0.0,4,4.0,4,15,4,4.0,4,4,320,Invalid rating scale inputs
+R0995,35.0,Female,Master's,Full-time,85000.0,10.0,9,0.0,4,4.0,4,15,4,4.0,4,4,320,Invalid rating scale inputs
+R0996,,,Bachelor's,,,,4,,3,,4,7,4,,4,4,180,
+R0997,,,Bachelor's,,,,4,,3,,4,7,4,,4,4,180,
+R0998,,,Bachelor's,,,,4,,3,,4,7,4,,4,4,180,
+R0999,,,Bachelor's,,,,4,,3,,4,7,4,,4,4,180,
+R1000,,,Bachelor's,,,,4,,3,,4,7,4,,4,4,180,
+R1001,,,Bachelor's,,,,4,,3,,4,7,4,,4,4,180,
+R1002,,,Bachelor's,,,,4,,3,,4,7,4,,4,4,180,
+R1003,,,Bachelor's,,,,4,,3,,4,7,4,,4,4,180,
+R1004,,,Bachelor's,,,,4,,3,,4,7,4,,4,4,180,
+R1005,,,Bachelor's,,,,4,,3,,4,7,4,,4,4,180,
+R1006,,,Bachelor's,,,,4,,3,,4,7,4,,4,4,180,
+R1007,,,Bachelor's,,,,4,,3,,4,7,4,,4,4,180,
+R1008,,,Bachelor's,,,,4,,3,,4,7,4,,4,4,180,
+R1009,,,Bachelor's,,,,4,,3,,4,7,4,,4,4,180,
+R1010,,,Bachelor's,,,,4,,3,,4,7,4,,4,4,180,
+R1011,19.0,Male,Doctorate,Student,950000.0,38.0,1,5.0,1,5.0,1,10,1,5.0,1,5,4900,Totally incoherent submission with contradicting profile metrics.
+R1012,19.0,Male,Doctorate,Student,950000.0,38.0,1,5.0,1,5.0,1,10,1,5.0,1,5,4900,Totally incoherent submission with contradicting profile metrics.
+R1013,19.0,Male,Doctorate,Student,950000.0,38.0,1,5.0,1,5.0,1,10,1,5.0,1,5,4900,Totally incoherent submission with contradicting profile metrics.
+R1014,19.0,Male,Doctorate,Student,950000.0,38.0,1,5.0,1,5.0,1,10,1,5.0,1,5,4900,Totally incoherent submission with contradicting profile metrics.
+R1015,19.0,Male,Doctorate,Student,950000.0,38.0,1,5.0,1,5.0,1,10,1,5.0,1,5,4900,Totally incoherent submission with contradicting profile metrics.
+R1016,19.0,Male,Doctorate,Student,950000.0,38.0,1,5.0,1,5.0,1,10,1,5.0,1,5,4900,Totally incoherent submission with contradicting profile metrics.
+R1017,19.0,Male,Doctorate,Student,950000.0,38.0,1,5.0,1,5.0,1,10,1,5.0,1,5,4900,Totally incoherent submission with contradicting profile metrics.
+R1018,19.0,Male,Doctorate,Student,950000.0,38.0,1,5.0,1,5.0,1,10,1,5.0,1,5,4900,Totally incoherent submission with contradicting profile metrics.
+R1019,19.0,Male,Doctorate,Student,950000.0,38.0,1,5.0,1,5.0,1,10,1,5.0,1,5,4900,Totally incoherent submission with contradicting profile metrics.
+R1020,19.0,Male,Doctorate,Student,950000.0,38.0,1,5.0,1,5.0,1,10,1,5.0,1,5,4900,Totally incoherent submission with contradicting profile metrics.
+R1021,19.0,Male,Doctorate,Student,950000.0,38.0,1,5.0,1,5.0,1,10,1,5.0,1,5,4900,Totally incoherent submission with contradicting profile metrics.
+R1022,19.0,Male,Doctorate,Student,950000.0,38.0,1,5.0,1,5.0,1,10,1,5.0,1,5,4900,Totally incoherent submission with contradicting profile metrics.
+R1023,19.0,Male,Doctorate,Student,950000.0,38.0,1,5.0,1,5.0,1,10,1,5.0,1,5,4900,Totally incoherent submission with contradicting profile metrics.
+R1024,19.0,Male,Doctorate,Student,950000.0,38.0,1,5.0,1,5.0,1,10,1,5.0,1,5,4900,Totally incoherent submission with contradicting profile metrics.
+R1025,19.0,Male,Doctorate,Student,950000.0,38.0,1,5.0,1,5.0,1,10,1,5.0,1,5,4900,Totally incoherent submission with contradicting profile metrics.
